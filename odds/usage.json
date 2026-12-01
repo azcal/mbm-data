@@ -1,6 +1,13 @@
 {
  "month": "2026-12",
- "remaining": null,
- "used": 0,
- "calls": []
+ "remaining": 493,
+ "used": 7,
+ "calls": [
+  {
+   "ts": "2026-12-01T06:42:46+00:00",
+   "sport": "americanfootball_nfl",
+   "status": 200,
+   "cost": "3"
+  }
+ ]
 }
