@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "remaining": 424,
- "used": 76,
+ "remaining": 422,
+ "used": 78,
  "calls": [
   {
    "ts": "2026-12-01T06:42:46+00:00",
@@ -90,6 +90,12 @@
   {
    "ts": "2026-12-05T03:31:21+00:00",
    "sport": "mma_mixed_martial_arts",
+   "status": 200,
+   "cost": "1"
+  },
+  {
+   "ts": "2026-12-05T19:12:09+00:00",
+   "sport": "soccer_epl",
    "status": 200,
    "cost": "1"
   }
