@@ -19,3 +19,5 @@ snap_date,event_id,start,name,state,completed,home,home_id,home_score,away,away_
 2026-12-03,401910089,2026-12-04T03:00Z,UTAH @ POR,pre,False,POR,22,0,UTAH,26,0,False
 2026-12-04,401909450,2026-12-05T00:00Z,PHI @ ATL,pre,False,ATL,1,0,PHI,20,0,False
 2026-12-04,401909451,2026-12-05T02:30Z,SA @ DAL,pre,False,DAL,6,0,SA,24,0,False
+2026-12-05,401909452,2026-12-06T00:30Z,BOS @ DET,pre,False,DET,8,0,BOS,2,0,False
+2026-12-05,401909453,2026-12-06T03:00Z,MEM @ POR,pre,False,POR,22,0,MEM,29,0,False
