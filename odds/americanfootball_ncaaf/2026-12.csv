@@ -1,0 +1,133 @@
+snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,draftkings,2026-12-05T22:10:53Z,spreads,Georgia Bulldogs,-23.5,1.82
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,draftkings,2026-12-05T22:10:53Z,spreads,Texas Longhorns,23.5,1.92
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,draftkings,2026-12-05T22:10:53Z,totals,Over,54.5,1.9
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,draftkings,2026-12-05T22:10:53Z,totals,Under,54.5,1.84
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,fanduel,2026-12-05T22:10:59Z,spreads,Georgia Bulldogs,-24.5,1.88
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,fanduel,2026-12-05T22:10:59Z,spreads,Texas Longhorns,24.5,1.88
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,fanduel,2026-12-05T22:10:59Z,totals,Over,53.5,1.93
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,fanduel,2026-12-05T22:10:59Z,totals,Under,53.5,1.82
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,mybookieag,2026-12-05T22:10:12Z,spreads,Georgia Bulldogs,-20.5,1.95
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,mybookieag,2026-12-05T22:10:12Z,spreads,Texas Longhorns,20.5,1.85
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,mybookieag,2026-12-05T22:10:12Z,totals,Over,50.5,1.95
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,mybookieag,2026-12-05T22:10:12Z,totals,Under,50.5,1.85
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,betmgm,2026-12-05T22:10:51Z,spreads,Georgia Bulldogs,-24.5,1.95
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,betmgm,2026-12-05T22:10:51Z,spreads,Texas Longhorns,24.5,1.8
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,betmgm,2026-12-05T22:10:51Z,totals,Over,54.5,1.93
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,betmgm,2026-12-05T22:10:51Z,totals,Under,54.5,1.83
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,pinnacle,2026-12-05T22:11:11Z,spreads,Georgia Bulldogs,-17.0,1.96
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,pinnacle,2026-12-05T22:11:11Z,spreads,Texas Longhorns,17.0,1.89
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,pinnacle,2026-12-05T22:11:11Z,totals,Over,47.0,1.91
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,pinnacle,2026-12-05T22:11:11Z,totals,Under,47.0,1.91
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,bovada,2026-12-05T22:07:29Z,spreads,Georgia Bulldogs,-19.5,1.87
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,bovada,2026-12-05T22:07:29Z,spreads,Texas Longhorns,19.5,1.87
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,bovada,2026-12-05T22:07:29Z,totals,Over,49.0,1.87
+2026-12-05T22:11:14+00:00,10779f897a0eba5e7c3d5805ba179cdf,2026-12-05T21:15:54Z,Georgia Bulldogs,Texas Longhorns,bovada,2026-12-05T22:07:29Z,totals,Under,49.0,1.87
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,2026-12-05T22:10:53Z,spreads,Indiana Hoosiers,-14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,2026-12-05T22:10:53Z,spreads,UCLA Bruins,14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,2026-12-05T22:10:53Z,totals,Over,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,draftkings,2026-12-05T22:10:53Z,totals,Under,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,2026-12-05T22:10:59Z,spreads,Indiana Hoosiers,-13.5,1.81
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,2026-12-05T22:10:59Z,spreads,UCLA Bruins,13.5,2.04
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,2026-12-05T22:10:59Z,totals,Over,40.5,1.88
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,fanduel,2026-12-05T22:10:59Z,totals,Under,40.5,1.94
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,2026-12-05T22:10:50Z,spreads,Indiana Hoosiers,-14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,2026-12-05T22:10:50Z,spreads,UCLA Bruins,14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,2026-12-05T22:10:50Z,totals,Over,40.5,1.86
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betonlineag,2026-12-05T22:10:50Z,totals,Under,40.5,1.96
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,2026-12-05T22:10:51Z,spreads,Indiana Hoosiers,-14.0,1.94
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,2026-12-05T22:10:51Z,spreads,UCLA Bruins,14.0,1.94
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,2026-12-05T22:10:51Z,totals,Over,40.5,1.87
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,lowvig,2026-12-05T22:10:51Z,totals,Under,40.5,1.98
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,mybookieag,2026-12-05T22:10:12Z,spreads,Indiana Hoosiers,-14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,mybookieag,2026-12-05T22:10:12Z,spreads,UCLA Bruins,14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,mybookieag,2026-12-05T22:10:12Z,totals,Over,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,mybookieag,2026-12-05T22:10:12Z,totals,Under,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betmgm,2026-12-05T22:10:51Z,spreads,Indiana Hoosiers,-14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betmgm,2026-12-05T22:10:51Z,spreads,UCLA Bruins,14.0,1.93
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betmgm,2026-12-05T22:10:51Z,totals,Over,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betmgm,2026-12-05T22:10:51Z,totals,Under,40.5,1.93
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,2026-12-05T22:11:12Z,spreads,Indiana Hoosiers,-14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,2026-12-05T22:11:12Z,spreads,UCLA Bruins,14.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,2026-12-05T22:11:12Z,totals,Over,41.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betus,2026-12-05T22:11:12Z,totals,Under,41.0,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betrivers,2026-12-05T22:10:42Z,spreads,Indiana Hoosiers,-14.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betrivers,2026-12-05T22:10:42Z,spreads,UCLA Bruins,14.5,1.88
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betrivers,2026-12-05T22:10:42Z,totals,Over,40.5,1.91
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,betrivers,2026-12-05T22:10:42Z,totals,Under,40.5,1.89
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,pinnacle,2026-12-05T22:11:11Z,spreads,Indiana Hoosiers,-14.0,1.87
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,pinnacle,2026-12-05T22:11:11Z,spreads,UCLA Bruins,14.0,2.02
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,pinnacle,2026-12-05T22:11:11Z,totals,Over,41.0,1.95
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,pinnacle,2026-12-05T22:11:11Z,totals,Under,41.0,1.9
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,2026-12-05T22:09:38Z,spreads,Indiana Hoosiers,-14.5,1.93
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,2026-12-05T22:09:38Z,spreads,UCLA Bruins,14.5,1.89
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,2026-12-05T22:09:38Z,totals,Over,41.0,1.93
+2026-12-05T22:11:14+00:00,95fd102b4a525d900e4ef4991a705bba,2026-12-06T01:00:00Z,Indiana Hoosiers,UCLA Bruins,bovada,2026-12-05T22:09:38Z,totals,Under,41.0,1.89
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,2026-12-05T22:10:59Z,spreads,North Texas Mean Green,4.5,1.89
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,2026-12-05T22:10:59Z,spreads,UTSA Roadrunners,-4.5,1.93
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,2026-12-05T22:10:59Z,totals,Over,57.5,1.83
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,fanduel,2026-12-05T22:10:59Z,totals,Under,57.5,2.0
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,2026-12-05T22:10:51Z,spreads,North Texas Mean Green,4.5,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,2026-12-05T22:10:51Z,spreads,UTSA Roadrunners,-4.5,1.98
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,2026-12-05T22:10:51Z,totals,Over,58.0,1.93
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,lowvig,2026-12-05T22:10:51Z,totals,Under,58.0,1.93
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,2026-12-05T22:10:50Z,spreads,North Texas Mean Green,4.5,1.88
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,2026-12-05T22:10:50Z,spreads,UTSA Roadrunners,-4.5,1.94
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,2026-12-05T22:10:50Z,totals,Over,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betonlineag,2026-12-05T22:10:50Z,totals,Under,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,2026-12-05T22:10:53Z,spreads,North Texas Mean Green,4.5,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,2026-12-05T22:10:53Z,spreads,UTSA Roadrunners,-4.5,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,2026-12-05T22:10:53Z,totals,Over,58.5,1.95
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,draftkings,2026-12-05T22:10:53Z,totals,Under,58.5,1.87
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,2026-12-05T22:11:12Z,spreads,North Texas Mean Green,4.5,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,2026-12-05T22:11:12Z,spreads,UTSA Roadrunners,-4.5,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,2026-12-05T22:11:12Z,totals,Over,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betus,2026-12-05T22:11:12Z,totals,Under,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,mybookieag,2026-12-05T22:10:12Z,spreads,North Texas Mean Green,4.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,mybookieag,2026-12-05T22:10:12Z,spreads,UTSA Roadrunners,-4.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,mybookieag,2026-12-05T22:10:12Z,totals,Over,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,mybookieag,2026-12-05T22:10:12Z,totals,Under,58.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,2026-12-05T22:10:51Z,spreads,North Texas Mean Green,4.5,1.89
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,2026-12-05T22:10:51Z,spreads,UTSA Roadrunners,-4.5,1.95
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,2026-12-05T22:10:51Z,totals,Over,58.5,1.95
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betmgm,2026-12-05T22:10:51Z,totals,Under,58.5,1.87
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,2026-12-05T22:10:42Z,spreads,North Texas Mean Green,4.5,1.88
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,2026-12-05T22:10:42Z,spreads,UTSA Roadrunners,-4.5,1.92
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,2026-12-05T22:10:42Z,totals,Over,57.5,1.87
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,betrivers,2026-12-05T22:10:42Z,totals,Under,57.5,1.93
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,pinnacle,2026-12-05T22:11:11Z,spreads,North Texas Mean Green,4.5,1.89
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,pinnacle,2026-12-05T22:11:11Z,spreads,UTSA Roadrunners,-4.5,2.0
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,pinnacle,2026-12-05T22:11:11Z,totals,Over,58.0,1.95
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,pinnacle,2026-12-05T22:11:11Z,totals,Under,58.0,1.9
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,2026-12-05T22:09:38Z,spreads,North Texas Mean Green,4.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,2026-12-05T22:09:38Z,spreads,UTSA Roadrunners,-4.0,1.91
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,2026-12-05T22:09:38Z,totals,Over,58.0,1.93
+2026-12-05T22:11:14+00:00,12e7bc89aa0d4e8b7670d859e27b4aa2,2026-12-06T01:00:00Z,UTSA Roadrunners,North Texas Mean Green,bovada,2026-12-05T22:09:38Z,totals,Under,58.0,1.89
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,draftkings,2026-12-05T22:10:53Z,spreads,Army Black Knights,-1.5,1.95
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,draftkings,2026-12-05T22:10:53Z,spreads,Navy Midshipmen,1.5,1.87
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,draftkings,2026-12-05T22:10:53Z,totals,Over,38.5,1.91
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,draftkings,2026-12-05T22:10:53Z,totals,Under,38.5,1.91
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,fanduel,2026-12-05T22:10:59Z,spreads,Army Black Knights,1.5,1.83
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,fanduel,2026-12-05T22:10:59Z,spreads,Navy Midshipmen,-1.5,2.0
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,fanduel,2026-12-05T22:10:59Z,totals,Over,37.5,1.83
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,fanduel,2026-12-05T22:10:59Z,totals,Under,37.5,2.0
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betrivers,2026-12-05T22:10:42Z,spreads,Army Black Knights,-1.5,1.88
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betrivers,2026-12-05T22:10:42Z,spreads,Navy Midshipmen,1.5,1.92
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betrivers,2026-12-05T22:10:42Z,totals,Over,39.5,1.83
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betrivers,2026-12-05T22:10:42Z,totals,Under,39.5,1.97
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betmgm,2026-12-05T22:10:51Z,spreads,Army Black Knights,-1.0,1.91
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betmgm,2026-12-05T22:10:51Z,spreads,Navy Midshipmen,1.0,1.93
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betmgm,2026-12-05T22:10:51Z,totals,Over,38.5,1.95
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betmgm,2026-12-05T22:10:51Z,totals,Under,38.5,1.89
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,lowvig,2026-12-05T22:10:51Z,spreads,Army Black Knights,0.0,1.94
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,lowvig,2026-12-05T22:10:51Z,spreads,Navy Midshipmen,0.0,1.94
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,lowvig,2026-12-05T22:10:51Z,totals,Over,38.0,1.97
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,lowvig,2026-12-05T22:10:51Z,totals,Under,38.0,1.88
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betonlineag,2026-12-05T22:10:50Z,spreads,Army Black Knights,0.0,1.91
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betonlineag,2026-12-05T22:10:50Z,spreads,Navy Midshipmen,0.0,1.91
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betonlineag,2026-12-05T22:10:50Z,totals,Over,38.0,1.95
+2026-12-05T22:11:14+00:00,ea19c798fc1f9c5f8c38a3a60be9448f,2026-12-12T20:00:00Z,Army Black Knights,Navy Midshipmen,betonlineag,2026-12-05T22:10:50Z,totals,Under,38.0,1.87
+2026-12-05T22:11:14+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,fanduel,2026-12-05T22:10:59Z,spreads,Delaware Blue Hens,2.5,2.0
+2026-12-05T22:11:14+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,fanduel,2026-12-05T22:10:59Z,spreads,Miami (OH) RedHawks,-2.5,1.83
+2026-12-05T22:11:14+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,fanduel,2026-12-05T22:10:59Z,totals,Over,54.5,1.88
+2026-12-05T22:11:14+00:00,f009fa70a49dbbb086cac6fd37683994,2026-12-22T18:30:00Z,Miami (OH) RedHawks,Delaware Blue Hens,fanduel,2026-12-05T22:10:59Z,totals,Under,54.5,1.94

@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "remaining": 422,
- "used": 78,
+ "remaining": 420,
+ "used": 80,
  "calls": [
   {
    "ts": "2026-12-01T06:42:46+00:00",
@@ -98,6 +98,12 @@
    "sport": "soccer_epl",
    "status": 200,
    "cost": "1"
+  },
+  {
+   "ts": "2026-12-05T22:11:14+00:00",
+   "sport": "americanfootball_ncaaf",
+   "status": 200,
+   "cost": "2"
   }
  ]
 }
