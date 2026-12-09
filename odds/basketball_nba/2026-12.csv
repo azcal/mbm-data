@@ -1935,3 +1935,55 @@ snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
 2026-12-08T07:31:50+00:00,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,2026-12-08T07:30:53Z,h2h,San Antonio Spurs,,1.29
 2026-12-08T07:31:50+00:00,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,2026-12-08T07:30:53Z,spreads,Memphis Grizzlies,8.5,1.91
 2026-12-08T07:31:50+00:00,c3b57d1696c9a70238a581ec77f73205,2026-12-09T02:40:00Z,Memphis Grizzlies,San Antonio Spurs,betus,2026-12-08T07:30:53Z,spreads,San Antonio Spurs,-8.5,1.91
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,fanduel,2026-12-09T06:34:50Z,h2h,Charlotte Hornets,,2.76
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,fanduel,2026-12-09T06:34:50Z,h2h,New York Knicks,,1.48
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,fanduel,2026-12-09T06:34:50Z,spreads,Charlotte Hornets,5.5,1.91
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,fanduel,2026-12-09T06:34:50Z,spreads,New York Knicks,-5.5,1.91
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,mybookieag,2026-12-09T06:24:17Z,h2h,Charlotte Hornets,,2.72
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,mybookieag,2026-12-09T06:24:17Z,h2h,New York Knicks,,1.47
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,mybookieag,2026-12-09T06:24:17Z,spreads,Charlotte Hornets,5.5,1.91
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,mybookieag,2026-12-09T06:24:17Z,spreads,New York Knicks,-5.5,1.91
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,betrivers,2026-12-09T06:35:09Z,h2h,Charlotte Hornets,,2.75
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,betrivers,2026-12-09T06:35:09Z,h2h,New York Knicks,,1.44
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,betrivers,2026-12-09T06:35:09Z,spreads,Charlotte Hornets,4.5,2.05
+2026-12-09T06:35:10+00:00,9cfc9baa9752f981c0113b26b79b944b,2026-12-11T00:10:00Z,Charlotte Hornets,New York Knicks,betrivers,2026-12-09T06:35:09Z,spreads,New York Knicks,-4.5,1.78
+2026-12-09T06:35:10+00:00,97c753cd144d320869fe16855811442c,2026-12-11T00:10:00Z,Washington Wizards,Indiana Pacers,fanduel,2026-12-09T06:34:50Z,h2h,Indiana Pacers,,1.56
+2026-12-09T06:35:10+00:00,97c753cd144d320869fe16855811442c,2026-12-11T00:10:00Z,Washington Wizards,Indiana Pacers,fanduel,2026-12-09T06:34:50Z,h2h,Washington Wizards,,2.5
+2026-12-09T06:35:10+00:00,97c753cd144d320869fe16855811442c,2026-12-11T00:10:00Z,Washington Wizards,Indiana Pacers,fanduel,2026-12-09T06:34:50Z,spreads,Indiana Pacers,-4.5,1.91
+2026-12-09T06:35:10+00:00,97c753cd144d320869fe16855811442c,2026-12-11T00:10:00Z,Washington Wizards,Indiana Pacers,fanduel,2026-12-09T06:34:50Z,spreads,Washington Wizards,4.5,1.91
+2026-12-09T06:35:10+00:00,b7805ab7469f9b223ebcc6617187b894,2026-12-11T00:40:00Z,Brooklyn Nets,New Orleans Pelicans,fanduel,2026-12-09T06:34:50Z,h2h,Brooklyn Nets,,1.86
+2026-12-09T06:35:10+00:00,b7805ab7469f9b223ebcc6617187b894,2026-12-11T00:40:00Z,Brooklyn Nets,New Orleans Pelicans,fanduel,2026-12-09T06:34:50Z,h2h,New Orleans Pelicans,,1.98
+2026-12-09T06:35:10+00:00,b7805ab7469f9b223ebcc6617187b894,2026-12-11T00:40:00Z,Brooklyn Nets,New Orleans Pelicans,fanduel,2026-12-09T06:34:50Z,spreads,Brooklyn Nets,-1.5,1.96
+2026-12-09T06:35:10+00:00,b7805ab7469f9b223ebcc6617187b894,2026-12-11T00:40:00Z,Brooklyn Nets,New Orleans Pelicans,fanduel,2026-12-09T06:34:50Z,spreads,New Orleans Pelicans,1.5,1.85
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,fanduel,2026-12-09T06:34:50Z,h2h,Oklahoma City Thunder,,1.68
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,fanduel,2026-12-09T06:34:50Z,h2h,Phoenix Suns,,2.26
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,fanduel,2026-12-09T06:34:50Z,spreads,Oklahoma City Thunder,-2.5,1.85
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,fanduel,2026-12-09T06:34:50Z,spreads,Phoenix Suns,2.5,1.96
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,mybookieag,2026-12-09T06:24:17Z,h2h,Oklahoma City Thunder,,1.66
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,mybookieag,2026-12-09T06:24:17Z,h2h,Phoenix Suns,,2.23
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,mybookieag,2026-12-09T06:24:17Z,spreads,Oklahoma City Thunder,-3.0,1.91
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,mybookieag,2026-12-09T06:24:17Z,spreads,Phoenix Suns,3.0,1.91
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,betrivers,2026-12-09T06:35:09Z,h2h,Oklahoma City Thunder,,1.64
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,betrivers,2026-12-09T06:35:09Z,h2h,Phoenix Suns,,2.28
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,betrivers,2026-12-09T06:35:09Z,spreads,Oklahoma City Thunder,-2.5,1.83
+2026-12-09T06:35:10+00:00,88c22bc043ecfdd25c812ef826078964,2026-12-11T02:10:00Z,Phoenix Suns,Oklahoma City Thunder,betrivers,2026-12-09T06:35:09Z,spreads,Phoenix Suns,2.5,1.97
+2026-12-09T06:35:10+00:00,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,fanduel,2026-12-09T06:34:50Z,h2h,Houston Rockets,,1.24
+2026-12-09T06:35:10+00:00,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,fanduel,2026-12-09T06:34:50Z,h2h,Los Angeles Clippers,,4.2
+2026-12-09T06:35:10+00:00,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,fanduel,2026-12-09T06:34:50Z,spreads,Houston Rockets,-9.5,1.91
+2026-12-09T06:35:10+00:00,34ff61dda661c447d568b9cfa765c26d,2026-12-11T03:40:00Z,Los Angeles Clippers,Houston Rockets,fanduel,2026-12-09T06:34:50Z,spreads,Los Angeles Clippers,9.5,1.91
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,2026-12-09T06:34:50Z,h2h,Boston Celtics,,2.24
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,2026-12-09T06:34:50Z,h2h,San Antonio Spurs,,1.68
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,2026-12-09T06:34:50Z,spreads,Boston Celtics,2.5,1.95
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,fanduel,2026-12-09T06:34:50Z,spreads,San Antonio Spurs,-2.5,1.87
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,2026-12-09T06:33:21Z,h2h,Boston Celtics,,2.25
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,2026-12-09T06:33:21Z,h2h,San Antonio Spurs,,1.68
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,2026-12-09T06:33:21Z,spreads,Boston Celtics,2.5,1.94
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,draftkings,2026-12-09T06:33:21Z,spreads,San Antonio Spurs,-2.5,1.88
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,2026-12-09T06:35:09Z,h2h,Boston Celtics,,2.25
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,2026-12-09T06:35:09Z,h2h,San Antonio Spurs,,1.66
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,2026-12-09T06:35:09Z,spreads,Boston Celtics,2.5,1.94
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,betrivers,2026-12-09T06:35:09Z,spreads,San Antonio Spurs,-2.5,1.85
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,2026-12-09T06:34:19Z,h2h,Boston Celtics,,2.3
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,2026-12-09T06:34:19Z,h2h,San Antonio Spurs,,1.67
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,2026-12-09T06:34:19Z,spreads,Boston Celtics,2.5,1.95
+2026-12-09T06:35:10+00:00,dbacd94b21acb42d8ed42a76ed0f7a73,2026-12-12T01:10:00Z,Boston Celtics,San Antonio Spurs,bovada,2026-12-09T06:34:19Z,spreads,San Antonio Spurs,-2.5,1.87
