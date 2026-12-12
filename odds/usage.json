@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "remaining": 343,
- "used": 157,
+ "remaining": 338,
+ "used": 162,
  "calls": [
   {
    "ts": "2026-12-01T06:42:46+00:00",
@@ -248,6 +248,24 @@
    "sport": "americanfootball_ncaaf",
    "status": 200,
    "cost": "2"
+  },
+  {
+   "ts": "2026-12-12T11:47:39+00:00",
+   "sport": "basketball_nba",
+   "status": 200,
+   "cost": "2"
+  },
+  {
+   "ts": "2026-12-12T11:47:39+00:00",
+   "sport": "icehockey_nhl",
+   "status": 200,
+   "cost": "1"
+  },
+  {
+   "ts": "2026-12-12T11:47:39+00:00",
+   "sport": "mma_mixed_martial_arts",
+   "status": 200,
+   "cost": "1"
   }
  ]
 }
