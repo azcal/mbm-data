@@ -3419,3 +3419,83 @@ snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
 2026-12-14T09:56:26+00:00,d14b3874b13c4a8222d11b881936eb0f,2026-12-15T03:10:00Z,Los Angeles Lakers,New Orleans Pelicans,betus,2026-12-14T09:55:53Z,h2h,New Orleans Pelicans,,3.18
 2026-12-14T09:56:26+00:00,d14b3874b13c4a8222d11b881936eb0f,2026-12-15T03:10:00Z,Los Angeles Lakers,New Orleans Pelicans,betus,2026-12-14T09:55:53Z,spreads,Los Angeles Lakers,-7.0,1.91
 2026-12-14T09:56:26+00:00,d14b3874b13c4a8222d11b881936eb0f,2026-12-15T03:10:00Z,Los Angeles Lakers,New Orleans Pelicans,betus,2026-12-14T09:55:53Z,spreads,New Orleans Pelicans,7.0,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,fanduel,2026-12-15T15:57:55Z,h2h,Cleveland Cavaliers,,2.62
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,fanduel,2026-12-15T15:57:55Z,h2h,San Antonio Spurs,,1.52
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,fanduel,2026-12-15T15:57:55Z,spreads,Cleveland Cavaliers,4.5,1.93
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,fanduel,2026-12-15T15:57:55Z,spreads,San Antonio Spurs,-4.5,1.89
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,mybookieag,2026-12-15T15:57:48Z,h2h,Cleveland Cavaliers,,2.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,mybookieag,2026-12-15T15:57:48Z,h2h,San Antonio Spurs,,1.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,mybookieag,2026-12-15T15:57:48Z,spreads,Cleveland Cavaliers,4.5,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,mybookieag,2026-12-15T15:57:48Z,spreads,San Antonio Spurs,-4.5,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betrivers,2026-12-15T15:57:23Z,h2h,Cleveland Cavaliers,,2.65
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betrivers,2026-12-15T15:57:23Z,h2h,San Antonio Spurs,,1.5
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betrivers,2026-12-15T15:57:23Z,spreads,Cleveland Cavaliers,4.5,1.93
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betrivers,2026-12-15T15:57:23Z,spreads,San Antonio Spurs,-4.5,1.87
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,draftkings,2026-12-15T15:57:24Z,h2h,Cleveland Cavaliers,,2.62
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,draftkings,2026-12-15T15:57:24Z,h2h,San Antonio Spurs,,1.52
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,draftkings,2026-12-15T15:57:24Z,spreads,Cleveland Cavaliers,4.5,1.95
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,draftkings,2026-12-15T15:57:24Z,spreads,San Antonio Spurs,-4.5,1.87
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betonlineag,2026-12-15T15:57:22Z,h2h,Cleveland Cavaliers,,2.65
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betonlineag,2026-12-15T15:57:22Z,h2h,San Antonio Spurs,,1.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betonlineag,2026-12-15T15:57:22Z,spreads,Cleveland Cavaliers,4.5,1.95
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betonlineag,2026-12-15T15:57:22Z,spreads,San Antonio Spurs,-4.5,1.87
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,lowvig,2026-12-15T15:57:49Z,h2h,Cleveland Cavaliers,,2.66
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,lowvig,2026-12-15T15:57:49Z,h2h,San Antonio Spurs,,1.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,lowvig,2026-12-15T15:57:49Z,spreads,Cleveland Cavaliers,4.5,1.99
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,lowvig,2026-12-15T15:57:49Z,spreads,San Antonio Spurs,-4.5,1.9
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betus,2026-12-15T15:57:34Z,h2h,Cleveland Cavaliers,,2.63
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betus,2026-12-15T15:57:34Z,h2h,San Antonio Spurs,,1.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betus,2026-12-15T15:57:34Z,spreads,Cleveland Cavaliers,4.5,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betus,2026-12-15T15:57:34Z,spreads,San Antonio Spurs,-4.5,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betmgm,2026-12-15T15:57:22Z,h2h,Cleveland Cavaliers,,2.6
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betmgm,2026-12-15T15:57:22Z,h2h,San Antonio Spurs,,1.53
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betmgm,2026-12-15T15:57:22Z,spreads,Cleveland Cavaliers,4.5,1.95
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,betmgm,2026-12-15T15:57:22Z,spreads,San Antonio Spurs,-4.5,1.89
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,pinnacle,2026-12-15T15:58:19Z,h2h,Cleveland Cavaliers,,2.66
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,pinnacle,2026-12-15T15:58:19Z,h2h,San Antonio Spurs,,1.54
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,pinnacle,2026-12-15T15:58:19Z,spreads,Cleveland Cavaliers,4.5,1.99
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,pinnacle,2026-12-15T15:58:19Z,spreads,San Antonio Spurs,-4.5,1.92
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,bovada,2026-12-15T15:56:32Z,h2h,Cleveland Cavaliers,,2.65
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,bovada,2026-12-15T15:56:32Z,h2h,San Antonio Spurs,,1.51
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,bovada,2026-12-15T15:56:32Z,spreads,Cleveland Cavaliers,4.5,1.91
+2026-12-15T15:58:26+00:00,e57194a2289b9f9bbc6466242a468a0b,2026-12-16T01:11:00Z,Cleveland Cavaliers,San Antonio Spurs,bovada,2026-12-15T15:56:32Z,spreads,San Antonio Spurs,-4.5,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,draftkings,2026-12-15T15:57:24Z,h2h,Denver Nuggets,,1.81
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,draftkings,2026-12-15T15:57:24Z,h2h,Portland Trail Blazers,,2.05
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,draftkings,2026-12-15T15:57:24Z,spreads,Denver Nuggets,-1.5,1.88
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,draftkings,2026-12-15T15:57:24Z,spreads,Portland Trail Blazers,1.5,1.93
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,lowvig,2026-12-15T15:57:49Z,h2h,Denver Nuggets,,1.81
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,lowvig,2026-12-15T15:57:49Z,h2h,Portland Trail Blazers,,2.07
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,lowvig,2026-12-15T15:57:49Z,spreads,Denver Nuggets,-1.5,1.9
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,lowvig,2026-12-15T15:57:49Z,spreads,Portland Trail Blazers,1.5,1.99
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betonlineag,2026-12-15T15:57:22Z,h2h,Denver Nuggets,,1.8
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betonlineag,2026-12-15T15:57:22Z,h2h,Portland Trail Blazers,,2.05
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betonlineag,2026-12-15T15:57:22Z,spreads,Denver Nuggets,-1.5,1.87
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betonlineag,2026-12-15T15:57:22Z,spreads,Portland Trail Blazers,1.5,1.95
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,pinnacle,2026-12-15T15:58:19Z,h2h,Denver Nuggets,,1.79
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,pinnacle,2026-12-15T15:58:19Z,h2h,Portland Trail Blazers,,2.14
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,pinnacle,2026-12-15T15:58:19Z,spreads,Denver Nuggets,-1.5,1.88
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,pinnacle,2026-12-15T15:58:19Z,spreads,Portland Trail Blazers,1.5,2.03
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,bovada,2026-12-15T15:56:32Z,h2h,Denver Nuggets,,1.77
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,bovada,2026-12-15T15:56:32Z,h2h,Portland Trail Blazers,,2.1
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,bovada,2026-12-15T15:56:32Z,spreads,Denver Nuggets,-2.0,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,bovada,2026-12-15T15:56:32Z,spreads,Portland Trail Blazers,2.0,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betrivers,2026-12-15T15:57:23Z,h2h,Denver Nuggets,,1.76
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betrivers,2026-12-15T15:57:23Z,h2h,Portland Trail Blazers,,2.08
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betrivers,2026-12-15T15:57:23Z,spreads,Denver Nuggets,-1.5,1.85
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betrivers,2026-12-15T15:57:23Z,spreads,Portland Trail Blazers,1.5,1.93
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betmgm,2026-12-15T15:57:22Z,h2h,Denver Nuggets,,1.8
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betmgm,2026-12-15T15:57:22Z,h2h,Portland Trail Blazers,,2.05
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betmgm,2026-12-15T15:57:22Z,spreads,Denver Nuggets,-1.5,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betmgm,2026-12-15T15:57:22Z,spreads,Portland Trail Blazers,1.5,1.93
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betus,2026-12-15T15:57:34Z,h2h,Denver Nuggets,,1.8
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betus,2026-12-15T15:57:34Z,h2h,Portland Trail Blazers,,2.05
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betus,2026-12-15T15:57:34Z,spreads,Denver Nuggets,-1.5,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,betus,2026-12-15T15:57:34Z,spreads,Portland Trail Blazers,1.5,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,fanduel,2026-12-15T15:57:55Z,h2h,Denver Nuggets,,1.81
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,fanduel,2026-12-15T15:57:55Z,h2h,Portland Trail Blazers,,2.06
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,fanduel,2026-12-15T15:57:55Z,spreads,Denver Nuggets,-1.5,1.88
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,fanduel,2026-12-15T15:57:55Z,spreads,Portland Trail Blazers,1.5,1.94
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,mybookieag,2026-12-15T15:57:48Z,h2h,Denver Nuggets,,1.81
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,mybookieag,2026-12-15T15:57:48Z,h2h,Portland Trail Blazers,,2.0
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,mybookieag,2026-12-15T15:57:48Z,spreads,Denver Nuggets,-1.5,1.91
+2026-12-15T15:58:26+00:00,bade1318616ed803656414ff90a37fb5,2026-12-16T04:10:00Z,Portland Trail Blazers,Denver Nuggets,mybookieag,2026-12-15T15:57:48Z,spreads,Portland Trail Blazers,1.5,1.91
