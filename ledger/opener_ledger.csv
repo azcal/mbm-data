@@ -502,13 +502,13 @@ nhl,2026-12-11T11:29:32+00:00,c2118d4a94590da00a033fa52ad00cf5,2026-12-12T00:10:
 mma,2026-12-12T11:47:39+00:00,129725e255a593caf7bbcd3ef179eb0e,2026-12-13T02:45:00Z,2026-12-12,King Green,Jared Gordon,away,Jared Gordon,betmgm,3.0,0.3333,0.4494,0.3302,0.3482,7,win,2.0,2026-12-13
 mma,2026-12-12T11:47:39+00:00,56f5df9c85bd6d84fd7a9063efc4e581,2026-12-13T02:15:00Z,2026-12-12,Damian Pinas,Christopher Ewert,away,Christopher Ewert,betonlineag,8.88,0.1126,0.2627,0.1123,1.3325,6,loss,-1.0,2026-12-13
 mma,2026-12-12T11:47:39+00:00,6364e09c83206a0aba10818d109f83a0,2026-12-12T23:15:00Z,2026-12-12,Malcolm Wellmaker,John Yannis,away,John Yannis,betonlineag,2.4,0.4167,0.503,0.4081,0.2072,7,win,1.4,2026-12-13
-nhl,2026-12-13T09:32:47+00:00,276ad6717232798cfd35865859193bef,2026-12-14T01:10:00Z,2026-12-13,St Louis Blues,Tampa Bay Lightning,away,Tampa Bay Lightning,fanduel,1.82,0.5495,0.569,0.5419,0.0356,10,,,
-nhl,2026-12-13T09:32:47+00:00,40386ec9a74f06ef333feb616ce2e470,2026-12-14T00:10:00Z,2026-12-13,Toronto Maple Leafs,Anaheim Ducks,away,Anaheim Ducks,betonlineag,2.15,0.4651,0.5017,0.4574,0.0787,10,,,
+nhl,2026-12-13T09:32:47+00:00,276ad6717232798cfd35865859193bef,2026-12-14T01:10:00Z,2026-12-13,St Louis Blues,Tampa Bay Lightning,away,Tampa Bay Lightning,fanduel,1.82,0.5495,0.569,0.5419,0.0356,10,win,0.82,2026-12-16
+nhl,2026-12-13T09:32:47+00:00,40386ec9a74f06ef333feb616ce2e470,2026-12-14T00:10:00Z,2026-12-13,Toronto Maple Leafs,Anaheim Ducks,away,Anaheim Ducks,betonlineag,2.15,0.4651,0.5017,0.4574,0.0787,10,win,1.15,2026-12-16
 nhl,2026-12-13T09:32:47+00:00,6074c2820bced8cf7d8d9bc4e218cbdc,2026-12-13T18:10:00Z,2026-12-13,Carolina Hurricanes,Boston Bruins,away,Boston Bruins,pinnacle,4.38,0.2283,0.2675,0.2336,0.1715,10,loss,-1.0,2026-12-14
 nhl,2026-12-13T09:32:47+00:00,c35f76b7aad73245afb8028e7cd16eac,2026-12-13T23:10:00Z,2026-12-13,New York Rangers,Columbus Blue Jackets,away,Columbus Blue Jackets,betonlineag,2.21,0.4525,0.4761,0.4382,0.0521,10,win,1.21,2026-12-14
-nhl,2026-12-14T09:56:26+00:00,7ba233f382e63016355e276684b26426,2026-12-15T03:10:00Z,2026-12-14,San Jose Sharks,Vancouver Canucks,away,Vancouver Canucks,pinnacle,3.0,0.3333,0.3562,0.3434,0.0685,10,,,
-nhl,2026-12-14T09:56:26+00:00,ab2c2eacc35e29d9a522b0a69d0a8f3b,2026-12-14T19:10:00Z,2026-12-14,Ottawa Senators,Buffalo Sabres,away,Buffalo Sabres,bovada,2.63,0.3802,0.4184,0.3811,0.1005,10,,,
-nhl,2026-12-14T09:56:26+00:00,bd20d3f4bacbceffcebb8afae3e454b3,2026-12-15T02:10:00Z,2026-12-14,Colorado Avalanche,Utah Mammoth,home,Colorado Avalanche,betonlineag,1.69,0.5917,0.6313,0.5743,0.067,10,,,
+nhl,2026-12-14T09:56:26+00:00,7ba233f382e63016355e276684b26426,2026-12-15T03:10:00Z,2026-12-14,San Jose Sharks,Vancouver Canucks,away,Vancouver Canucks,pinnacle,3.0,0.3333,0.3562,0.3434,0.0685,10,loss,-1.0,2026-12-16
+nhl,2026-12-14T09:56:26+00:00,ab2c2eacc35e29d9a522b0a69d0a8f3b,2026-12-14T19:10:00Z,2026-12-14,Ottawa Senators,Buffalo Sabres,away,Buffalo Sabres,bovada,2.63,0.3802,0.4184,0.3811,0.1005,10,win,1.63,2026-12-16
+nhl,2026-12-14T09:56:26+00:00,bd20d3f4bacbceffcebb8afae3e454b3,2026-12-15T02:10:00Z,2026-12-14,Colorado Avalanche,Utah Mammoth,home,Colorado Avalanche,betonlineag,1.69,0.5917,0.6313,0.5743,0.067,10,loss,-1.0,2026-12-16
 nba,2026-12-16T09:45:10+00:00,17d31bfbbb6873458ab165e698b20714,2026-12-17T01:10:00Z,2026-12-16,Oklahoma City Thunder,Sacramento Kings,away,Sacramento Kings,betmgm,6.5,0.1538,0.194,0.1538,0.2607,9,,,
 nba,2026-12-16T09:45:10+00:00,22473e82c56f0132a1d7b7f6a17369b2,2026-12-17T01:10:00Z,2026-12-16,Memphis Grizzlies,Miami Heat,home,Memphis Grizzlies,fanduel,2.14,0.4673,0.5212,0.4578,0.1153,10,,,
 nba,2026-12-16T09:45:10+00:00,2d35573021ca035b35bd0414818bedd9,2026-12-17T00:10:00Z,2026-12-16,Detroit Pistons,Phoenix Suns,home,Detroit Pistons,fanduel,1.53,0.6536,0.6796,0.6411,0.0398,9,,,
@@ -517,3 +517,5 @@ nba,2026-12-16T09:45:10+00:00,7e166451c3b8a399a026860b1dd00ab6,2026-12-17T01:40:
 nba,2026-12-16T09:45:10+00:00,8f086ea69c49c3442192198a95bc79e8,2026-12-17T00:40:00Z,2026-12-16,Toronto Raptors,San Antonio Spurs,away,San Antonio Spurs,pinnacle,1.9,0.5263,0.6788,0.5234,0.2898,8,,,
 nba,2026-12-16T09:45:10+00:00,e746cc4d682ab4de0e5f5f8d43e995c2,2026-12-17T01:10:00Z,2026-12-16,Chicago Bulls,Utah Jazz,home,Chicago Bulls,lowvig,1.85,0.5405,0.601,0.5311,0.1119,9,,,
 nba,2026-12-16T09:45:10+00:00,f1c980f857dd11d640f972dc5a5f09e3,2026-12-17T00:10:00Z,2026-12-16,Orlando Magic,Cleveland Cavaliers,home,Orlando Magic,betonlineag,1.65,0.6061,0.6664,0.588,0.0995,8,,,
+nhl,2026-12-16T09:45:10+00:00,8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,2026-12-16,Vegas Golden Knights,San Jose Sharks,away,San Jose Sharks,pinnacle,3.01,0.3322,0.376,0.3303,0.1317,10,,,
+nhl,2026-12-16T09:45:10+00:00,a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,2026-12-16,Anaheim Ducks,Vancouver Canucks,away,Vancouver Canucks,betmgm,3.25,0.3077,0.3279,0.2991,0.0657,10,,,
