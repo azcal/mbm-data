@@ -519,10 +519,10 @@ nba,2026-12-16T09:45:10+00:00,e746cc4d682ab4de0e5f5f8d43e995c2,2026-12-17T01:10:
 nba,2026-12-16T09:45:10+00:00,f1c980f857dd11d640f972dc5a5f09e3,2026-12-17T00:10:00Z,2026-12-16,Orlando Magic,Cleveland Cavaliers,home,Orlando Magic,betonlineag,1.65,0.6061,0.6664,0.588,0.0995,8,loss,-1.0,2026-12-17
 nhl,2026-12-16T09:45:10+00:00,8c681e403be2a64a5d683474c05c3487,2026-12-17T03:10:00Z,2026-12-16,Vegas Golden Knights,San Jose Sharks,away,San Jose Sharks,pinnacle,3.01,0.3322,0.376,0.3303,0.1317,10,win,2.01,2026-12-17
 nhl,2026-12-16T09:45:10+00:00,a49a0cb4d2d6fcae0b51bc1552a1bd5b,2026-12-17T02:10:00Z,2026-12-16,Anaheim Ducks,Vancouver Canucks,away,Vancouver Canucks,betmgm,3.25,0.3077,0.3279,0.2991,0.0657,10,loss,-1.0,2026-12-17
-nba,2026-12-17T02:11:38+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,2026-12-17,Denver Nuggets,Atlanta Hawks,away,Atlanta Hawks,bovada,3.15,0.3175,0.4849,0.3156,0.5275,4,,,
-nba,2026-12-17T02:11:38+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,2026-12-17,Philadelphia 76ers,Dallas Mavericks,away,Dallas Mavericks,fanduel,2.9,0.3448,0.4496,0.3326,0.3038,3,,,
-nhl,2026-12-17T02:11:38+00:00,1ff4f5e390985f6c07a0829fa5ff616e,2026-12-18T00:10:00Z,2026-12-17,Washington Capitals,Detroit Red Wings,away,Detroit Red Wings,betonlineag,2.71,0.369,0.3834,0.3604,0.0391,9,,,
-nhl,2026-12-17T02:11:38+00:00,9f389d3b654443ab556f79e892f6ae37,2026-12-18T00:10:00Z,2026-12-17,Pittsburgh Penguins,Los Angeles Kings,home,Pittsburgh Penguins,betrivers,1.85,0.5405,0.5842,0.5296,0.0807,9,,,
+nba,2026-12-17T02:11:38+00:00,1dd29cca19d34e7c3ce46c2f17be593f,2026-12-18T02:10:00Z,2026-12-17,Denver Nuggets,Atlanta Hawks,away,Atlanta Hawks,bovada,3.15,0.3175,0.4849,0.3156,0.5275,4,win,2.15,2026-12-18
+nba,2026-12-17T02:11:38+00:00,bbac99a30df5c40cf51a325fe9bc2847,2026-12-18T00:10:00Z,2026-12-17,Philadelphia 76ers,Dallas Mavericks,away,Dallas Mavericks,fanduel,2.9,0.3448,0.4496,0.3326,0.3038,3,loss,-1.0,2026-12-18
+nhl,2026-12-17T02:11:38+00:00,1ff4f5e390985f6c07a0829fa5ff616e,2026-12-18T00:10:00Z,2026-12-17,Washington Capitals,Detroit Red Wings,away,Detroit Red Wings,betonlineag,2.71,0.369,0.3834,0.3604,0.0391,9,win,1.71,2026-12-18
+nhl,2026-12-17T02:11:38+00:00,9f389d3b654443ab556f79e892f6ae37,2026-12-18T00:10:00Z,2026-12-17,Pittsburgh Penguins,Los Angeles Kings,home,Pittsburgh Penguins,betrivers,1.85,0.5405,0.5842,0.5296,0.0807,9,loss,-1.0,2026-12-18
 nba,2026-12-18T01:21:27+00:00,23950bc108c9b904ab75e600724a82b9,2026-12-19T01:10:00Z,2026-12-18,Minnesota Timberwolves,Los Angeles Lakers,home,Minnesota Timberwolves,betrivers,1.85,0.5405,0.5711,0.5375,0.0565,5,,,
 nba,2026-12-18T01:21:27+00:00,289f751f39fdc169b7f561f73c13c116,2026-12-19T01:10:00Z,2026-12-18,Memphis Grizzlies,Houston Rockets,home,Memphis Grizzlies,betrivers,2.5,0.4,0.4798,0.4081,0.1995,5,,,
 nba,2026-12-18T01:21:27+00:00,29e4766ce10a58ce47c86c23243d6916,2026-12-19T01:10:00Z,2026-12-18,San Antonio Spurs,Chicago Bulls,away,Chicago Bulls,bovada,6.75,0.1481,0.2141,0.1629,0.4452,5,,,
@@ -536,3 +536,5 @@ nba,2026-12-18T01:21:27+00:00,f8d1f260b9ff6b176b16106428da0105,2026-12-19T00:40:
 nhl,2026-12-18T01:21:27+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:10:00Z,2026-12-18,Philadelphia Flyers,Detroit Red Wings,away,Detroit Red Wings,fanduel,2.46,0.4065,0.4674,0.3951,0.1498,8,,,
 nhl,2026-12-18T01:21:27+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:10:00Z,2026-12-18,Pittsburgh Penguins,Seattle Kraken,home,Pittsburgh Penguins,betrivers,1.6,0.625,0.6476,0.6241,0.0362,5,,,
 nhl,2026-12-18T01:21:27+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:40:00Z,2026-12-18,Buffalo Sabres,Montréal Canadiens,home,Buffalo Sabres,betonlineag,2.08,0.4808,0.5292,0.4706,0.1007,9,,,
+nhl,2026-12-18T01:21:27+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:10:00Z,2026-12-18,Pittsburgh Penguins,Seattle Kraken,away,Seattle Kraken,bovada,2.58,0.3876,0.408,0.3759,0.0526,5,,,
+nhl,2026-12-18T01:21:27+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,2026-12-18,Colorado Avalanche,Carolina Hurricanes,home,Colorado Avalanche,betonlineag,2.11,0.4739,0.5322,0.4655,0.1229,8,,,
