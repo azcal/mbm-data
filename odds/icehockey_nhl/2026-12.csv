@@ -2929,3 +2929,269 @@ snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
 2026-12-18T01:21:27+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,fanduel,2026-12-18T01:20:55Z,h2h,Vegas Golden Knights,,1.57
 2026-12-18T01:21:27+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,bovada,2026-12-18T01:21:00Z,h2h,New York Islanders,,2.5
 2026-12-18T01:21:27+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,bovada,2026-12-18T01:21:00Z,h2h,Vegas Golden Knights,,1.57
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,draftkings,2026-12-19T01:09:11Z,h2h,Pittsburgh Penguins,,1.29
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,draftkings,2026-12-19T01:09:11Z,h2h,Seattle Kraken,,3.5
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,betmgm,2026-12-19T01:08:26Z,h2h,Pittsburgh Penguins,,1.29
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,betmgm,2026-12-19T01:08:26Z,h2h,Seattle Kraken,,3.7
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,fanduel,2026-12-19T01:09:20Z,h2h,Pittsburgh Penguins,,1.29
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,fanduel,2026-12-19T01:09:20Z,h2h,Seattle Kraken,,3.55
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,bovada,2026-12-19T01:08:14Z,h2h,Pittsburgh Penguins,,1.3
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,bovada,2026-12-19T01:08:14Z,h2h,Seattle Kraken,,3.4
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,mybookieag,2026-12-19T01:08:02Z,h2h,Pittsburgh Penguins,,1.3
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,mybookieag,2026-12-19T01:08:02Z,h2h,Seattle Kraken,,3.35
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,pinnacle,2026-12-19T01:09:09Z,h2h,Pittsburgh Penguins,,1.32
+2026-12-19T01:09:20+00:00,2e9eff2d6cc2822eb69babaccee844b7,2026-12-19T00:08:06Z,Pittsburgh Penguins,Seattle Kraken,pinnacle,2026-12-19T01:09:09Z,h2h,Seattle Kraken,,3.57
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,draftkings,2026-12-19T01:09:11Z,h2h,Nashville Predators,,1.57
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,draftkings,2026-12-19T01:09:11Z,h2h,New York Rangers,,2.35
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,betmgm,2026-12-19T01:08:26Z,h2h,Nashville Predators,,1.8
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,betmgm,2026-12-19T01:08:26Z,h2h,New York Rangers,,2.0
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,fanduel,2026-12-19T01:08:37Z,h2h,Nashville Predators,,1.62
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,fanduel,2026-12-19T01:08:37Z,h2h,New York Rangers,,2.26
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,pinnacle,2026-12-19T01:09:09Z,h2h,Nashville Predators,,1.87
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,pinnacle,2026-12-19T01:09:09Z,h2h,New York Rangers,,1.98
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,bovada,2026-12-19T01:08:14Z,h2h,Nashville Predators,,1.77
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,bovada,2026-12-19T01:08:14Z,h2h,New York Rangers,,2.0
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,mybookieag,2026-12-19T01:08:02Z,h2h,Nashville Predators,,1.85
+2026-12-19T01:09:20+00:00,19b2372529b3641ca0262710d1c9c7e0,2026-12-19T00:08:20Z,New York Rangers,Nashville Predators,mybookieag,2026-12-19T01:08:02Z,h2h,New York Rangers,,1.9
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,draftkings,2026-12-19T01:09:11Z,h2h,Detroit Red Wings,,3.2
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,draftkings,2026-12-19T01:09:11Z,h2h,Philadelphia Flyers,,1.34
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,betmgm,2026-12-19T01:08:26Z,h2h,Detroit Red Wings,,3.3
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,betmgm,2026-12-19T01:08:26Z,h2h,Philadelphia Flyers,,1.33
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,fanduel,2026-12-19T01:07:54Z,h2h,Detroit Red Wings,,2.2
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,fanduel,2026-12-19T01:07:54Z,h2h,Philadelphia Flyers,,1.65
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,bovada,2026-12-19T01:08:14Z,h2h,Detroit Red Wings,,3.1
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,bovada,2026-12-19T01:08:14Z,h2h,Philadelphia Flyers,,1.35
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,pinnacle,2026-12-19T01:09:09Z,h2h,Detroit Red Wings,,2.28
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,pinnacle,2026-12-19T01:09:09Z,h2h,Philadelphia Flyers,,1.67
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,mybookieag,2026-12-19T01:08:02Z,h2h,Detroit Red Wings,,2.1
+2026-12-19T01:09:20+00:00,1c55164f2393b8fafa0c786b7a6065c6,2026-12-19T00:08:50Z,Philadelphia Flyers,Detroit Red Wings,mybookieag,2026-12-19T01:08:02Z,h2h,Philadelphia Flyers,,1.7
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,draftkings,2026-12-19T01:09:11Z,h2h,Buffalo Sabres,,1.91
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,draftkings,2026-12-19T01:09:11Z,h2h,Montréal Canadiens,,1.83
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,betmgm,2026-12-19T01:08:26Z,h2h,Buffalo Sabres,,1.91
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,betmgm,2026-12-19T01:08:26Z,h2h,Montréal Canadiens,,1.87
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,pinnacle,2026-12-19T01:09:09Z,h2h,Buffalo Sabres,,2.06
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,pinnacle,2026-12-19T01:09:09Z,h2h,Montréal Canadiens,,1.81
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,fanduel,2026-12-19T01:09:20Z,h2h,Buffalo Sabres,,1.88
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,fanduel,2026-12-19T01:09:20Z,h2h,Montréal Canadiens,,1.88
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,bovada,2026-12-19T01:08:14Z,h2h,Buffalo Sabres,,1.87
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,bovada,2026-12-19T01:08:14Z,h2h,Montréal Canadiens,,1.87
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,mybookieag,2026-12-19T01:08:02Z,h2h,Buffalo Sabres,,1.95
+2026-12-19T01:09:20+00:00,b289a84fdbc16580d286c13f654abbbe,2026-12-19T00:38:48Z,Buffalo Sabres,Montréal Canadiens,mybookieag,2026-12-19T01:08:02Z,h2h,Montréal Canadiens,,1.8
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,draftkings,2026-12-19T01:09:11Z,h2h,Anaheim Ducks,,2.35
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,draftkings,2026-12-19T01:09:11Z,h2h,Minnesota Wild,,1.57
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betonlineag,2026-12-19T01:09:02Z,h2h,Anaheim Ducks,,2.46
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betonlineag,2026-12-19T01:09:02Z,h2h,Minnesota Wild,,1.6
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,lowvig,2026-12-19T01:09:11Z,h2h,Anaheim Ducks,,2.46
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,lowvig,2026-12-19T01:09:11Z,h2h,Minnesota Wild,,1.6
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betus,2026-12-19T01:08:46Z,h2h,Anaheim Ducks,,2.5
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betus,2026-12-19T01:08:46Z,h2h,Minnesota Wild,,1.57
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betmgm,2026-12-19T01:08:26Z,h2h,Anaheim Ducks,,2.45
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,betmgm,2026-12-19T01:08:26Z,h2h,Minnesota Wild,,1.57
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,fanduel,2026-12-19T01:09:20Z,h2h,Anaheim Ducks,,2.46
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,fanduel,2026-12-19T01:09:20Z,h2h,Minnesota Wild,,1.56
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,pinnacle,2026-12-19T01:09:09Z,h2h,Anaheim Ducks,,2.57
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,pinnacle,2026-12-19T01:09:09Z,h2h,Minnesota Wild,,1.57
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,bovada,2026-12-19T01:08:14Z,h2h,Anaheim Ducks,,2.55
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,bovada,2026-12-19T01:08:14Z,h2h,Minnesota Wild,,1.56
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,mybookieag,2026-12-19T01:03:47Z,h2h,Anaheim Ducks,,2.44
+2026-12-19T01:09:20+00:00,0560a52a2b43f4c42160cde3fcf278ab,2026-12-19T01:08:56Z,Minnesota Wild,Anaheim Ducks,mybookieag,2026-12-19T01:03:47Z,h2h,Minnesota Wild,,1.56
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,draftkings,2026-12-19T01:09:11Z,h2h,Carolina Hurricanes,,1.8
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,draftkings,2026-12-19T01:09:11Z,h2h,Colorado Avalanche,,2.05
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,lowvig,2026-12-19T01:09:11Z,h2h,Carolina Hurricanes,,1.81
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,lowvig,2026-12-19T01:09:11Z,h2h,Colorado Avalanche,,2.09
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betonlineag,2026-12-19T01:09:02Z,h2h,Carolina Hurricanes,,1.81
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betonlineag,2026-12-19T01:09:02Z,h2h,Colorado Avalanche,,2.09
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betus,2026-12-19T01:08:46Z,h2h,Carolina Hurricanes,,1.77
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betus,2026-12-19T01:08:46Z,h2h,Colorado Avalanche,,2.1
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betmgm,2026-12-19T01:08:26Z,h2h,Carolina Hurricanes,,1.8
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betmgm,2026-12-19T01:08:26Z,h2h,Colorado Avalanche,,2.05
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betrivers,2026-12-19T01:08:44Z,h2h,Carolina Hurricanes,,1.82
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,betrivers,2026-12-19T01:08:44Z,h2h,Colorado Avalanche,,2.02
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,fanduel,2026-12-19T01:09:20Z,h2h,Carolina Hurricanes,,1.79
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,fanduel,2026-12-19T01:09:20Z,h2h,Colorado Avalanche,,2.05
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,bovada,2026-12-19T01:08:14Z,h2h,Carolina Hurricanes,,1.77
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,bovada,2026-12-19T01:08:14Z,h2h,Colorado Avalanche,,2.1
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,mybookieag,2026-12-19T01:08:02Z,h2h,Carolina Hurricanes,,1.77
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,mybookieag,2026-12-19T01:08:02Z,h2h,Colorado Avalanche,,2.06
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,pinnacle,2026-12-19T01:09:09Z,h2h,Carolina Hurricanes,,1.8
+2026-12-19T01:09:20+00:00,2f982585216f41d72d1cdb65bc842f25,2026-12-19T02:10:00Z,Colorado Avalanche,Carolina Hurricanes,pinnacle,2026-12-19T01:09:09Z,h2h,Colorado Avalanche,,2.13
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,draftkings,2026-12-19T01:09:11Z,h2h,New York Islanders,,2.45
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,draftkings,2026-12-19T01:09:11Z,h2h,Vegas Golden Knights,,1.57
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,lowvig,2026-12-19T01:09:11Z,h2h,New York Islanders,,2.48
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,lowvig,2026-12-19T01:09:11Z,h2h,Vegas Golden Knights,,1.6
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betonlineag,2026-12-19T01:09:02Z,h2h,New York Islanders,,2.48
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betonlineag,2026-12-19T01:09:02Z,h2h,Vegas Golden Knights,,1.6
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betus,2026-12-19T01:08:46Z,h2h,New York Islanders,,2.5
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betus,2026-12-19T01:08:46Z,h2h,Vegas Golden Knights,,1.57
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betmgm,2026-12-19T01:08:26Z,h2h,New York Islanders,,2.5
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betmgm,2026-12-19T01:08:26Z,h2h,Vegas Golden Knights,,1.56
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betrivers,2026-12-19T01:08:44Z,h2h,New York Islanders,,2.48
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,betrivers,2026-12-19T01:08:44Z,h2h,Vegas Golden Knights,,1.56
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,pinnacle,2026-12-19T01:09:09Z,h2h,New York Islanders,,2.48
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,pinnacle,2026-12-19T01:09:09Z,h2h,Vegas Golden Knights,,1.61
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,fanduel,2026-12-19T01:09:20Z,h2h,New York Islanders,,2.46
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,fanduel,2026-12-19T01:09:20Z,h2h,Vegas Golden Knights,,1.56
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,bovada,2026-12-19T01:08:14Z,h2h,New York Islanders,,2.47
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,bovada,2026-12-19T01:08:14Z,h2h,Vegas Golden Knights,,1.58
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,mybookieag,2026-12-19T01:08:02Z,h2h,New York Islanders,,2.43
+2026-12-19T01:09:20+00:00,231cef77d1401706afff447bf9c025f5,2026-12-19T03:10:00Z,Vegas Golden Knights,New York Islanders,mybookieag,2026-12-19T01:08:02Z,h2h,Vegas Golden Knights,,1.57
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,draftkings,2026-12-19T01:09:11Z,h2h,Boston Bruins,,2.7
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,draftkings,2026-12-19T01:09:11Z,h2h,New Jersey Devils,,1.49
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betonlineag,2026-12-19T01:09:02Z,h2h,Boston Bruins,,2.79
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betonlineag,2026-12-19T01:09:02Z,h2h,New Jersey Devils,,1.49
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,lowvig,2026-12-19T01:09:11Z,h2h,Boston Bruins,,2.79
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,lowvig,2026-12-19T01:09:11Z,h2h,New Jersey Devils,,1.49
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betmgm,2026-12-19T01:08:26Z,h2h,Boston Bruins,,2.7
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betmgm,2026-12-19T01:08:26Z,h2h,New Jersey Devils,,1.48
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betus,2026-12-19T01:08:46Z,h2h,Boston Bruins,,2.75
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betus,2026-12-19T01:08:46Z,h2h,New Jersey Devils,,1.49
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betrivers,2026-12-19T01:08:44Z,h2h,Boston Bruins,,2.63
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,betrivers,2026-12-19T01:08:44Z,h2h,New Jersey Devils,,1.51
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,fanduel,2026-12-19T01:09:20Z,h2h,Boston Bruins,,2.68
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,fanduel,2026-12-19T01:09:20Z,h2h,New Jersey Devils,,1.49
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,2026-12-19T01:09:09Z,h2h,Boston Bruins,,2.79
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,2026-12-19T01:09:09Z,h2h,New Jersey Devils,,1.5
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,bovada,2026-12-19T01:08:14Z,h2h,Boston Bruins,,2.75
+2026-12-19T01:09:20+00:00,36f0ad5c84d6bfd5e5d882cdab878c43,2026-12-19T17:10:00Z,New Jersey Devils,Boston Bruins,bovada,2026-12-19T01:08:14Z,h2h,New Jersey Devils,,1.48
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,draftkings,2026-12-19T01:09:11Z,h2h,Calgary Flames,,2.95
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,draftkings,2026-12-19T01:09:11Z,h2h,Florida Panthers,,1.42
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betonlineag,2026-12-19T01:09:02Z,h2h,Calgary Flames,,3.04
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betonlineag,2026-12-19T01:09:02Z,h2h,Florida Panthers,,1.43
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,lowvig,2026-12-19T01:09:11Z,h2h,Calgary Flames,,3.04
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,lowvig,2026-12-19T01:09:11Z,h2h,Florida Panthers,,1.43
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betmgm,2026-12-19T01:08:26Z,h2h,Calgary Flames,,3.0
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betmgm,2026-12-19T01:08:26Z,h2h,Florida Panthers,,1.4
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betus,2026-12-19T01:08:46Z,h2h,Calgary Flames,,3.0
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betus,2026-12-19T01:08:46Z,h2h,Florida Panthers,,1.43
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betrivers,2026-12-19T01:08:44Z,h2h,Calgary Flames,,2.95
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,betrivers,2026-12-19T01:08:44Z,h2h,Florida Panthers,,1.43
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,fanduel,2026-12-19T01:09:20Z,h2h,Calgary Flames,,2.98
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,fanduel,2026-12-19T01:09:20Z,h2h,Florida Panthers,,1.41
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,pinnacle,2026-12-19T01:09:09Z,h2h,Calgary Flames,,3.06
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,pinnacle,2026-12-19T01:09:09Z,h2h,Florida Panthers,,1.43
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,bovada,2026-12-19T01:08:14Z,h2h,Calgary Flames,,3.0
+2026-12-19T01:09:20+00:00,a4a55417717b7089683e992491c27877,2026-12-19T18:10:00Z,Florida Panthers,Calgary Flames,bovada,2026-12-19T01:08:14Z,h2h,Florida Panthers,,1.42
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,draftkings,2026-12-19T01:09:11Z,h2h,Edmonton Oilers,,1.8
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,draftkings,2026-12-19T01:09:11Z,h2h,Utah Mammoth,,2.05
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betonlineag,2026-12-19T01:09:02Z,h2h,Edmonton Oilers,,1.85
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betonlineag,2026-12-19T01:09:02Z,h2h,Utah Mammoth,,2.04
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,lowvig,2026-12-19T01:09:11Z,h2h,Edmonton Oilers,,1.85
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,lowvig,2026-12-19T01:09:11Z,h2h,Utah Mammoth,,2.04
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betmgm,2026-12-19T01:08:26Z,h2h,Edmonton Oilers,,1.83
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betmgm,2026-12-19T01:08:26Z,h2h,Utah Mammoth,,2.0
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betus,2026-12-19T01:08:46Z,h2h,Edmonton Oilers,,1.83
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betus,2026-12-19T01:08:46Z,h2h,Utah Mammoth,,2.0
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betrivers,2026-12-19T01:08:44Z,h2h,Edmonton Oilers,,1.8
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,betrivers,2026-12-19T01:08:44Z,h2h,Utah Mammoth,,2.05
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,fanduel,2026-12-19T01:09:20Z,h2h,Edmonton Oilers,,1.83
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,fanduel,2026-12-19T01:09:20Z,h2h,Utah Mammoth,,2.0
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,pinnacle,2026-12-19T01:09:09Z,h2h,Edmonton Oilers,,1.85
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,pinnacle,2026-12-19T01:09:09Z,h2h,Utah Mammoth,,2.06
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,bovada,2026-12-19T01:08:14Z,h2h,Edmonton Oilers,,1.82
+2026-12-19T01:09:20+00:00,0610068b49061396b19528ef8d03a7f7,2026-12-19T20:40:00Z,Edmonton Oilers,Utah Mammoth,bovada,2026-12-19T01:08:14Z,h2h,Utah Mammoth,,2.02
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betrivers,2026-12-19T01:08:44Z,h2h,Minnesota Wild,,1.72
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betrivers,2026-12-19T01:08:44Z,h2h,Montréal Canadiens,,2.17
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,fanduel,2026-12-19T01:09:20Z,h2h,Minnesota Wild,,1.69
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,fanduel,2026-12-19T01:09:20Z,h2h,Montréal Canadiens,,2.2
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betonlineag,2026-12-19T01:09:02Z,h2h,Minnesota Wild,,1.69
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betonlineag,2026-12-19T01:09:02Z,h2h,Montréal Canadiens,,2.28
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,lowvig,2026-12-19T01:09:11Z,h2h,Minnesota Wild,,1.69
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,lowvig,2026-12-19T01:09:11Z,h2h,Montréal Canadiens,,2.28
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,draftkings,2026-12-19T01:09:11Z,h2h,Minnesota Wild,,1.68
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,draftkings,2026-12-19T01:09:11Z,h2h,Montréal Canadiens,,2.24
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betmgm,2026-12-19T01:08:26Z,h2h,Minnesota Wild,,1.67
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betmgm,2026-12-19T01:08:26Z,h2h,Montréal Canadiens,,2.25
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betus,2026-12-19T01:08:46Z,h2h,Minnesota Wild,,1.69
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,betus,2026-12-19T01:08:46Z,h2h,Montréal Canadiens,,2.25
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,bovada,2026-12-19T01:08:14Z,h2h,Minnesota Wild,,1.69
+2026-12-19T01:09:20+00:00,2a96bfba1ace40135964bb5556365fd4,2026-12-20T00:00:00Z,Minnesota Wild,Montréal Canadiens,bovada,2026-12-19T01:08:14Z,h2h,Montréal Canadiens,,2.25
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,draftkings,2026-12-19T01:09:11Z,h2h,Columbus Blue Jackets,,1.87
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,draftkings,2026-12-19T01:09:11Z,h2h,Los Angeles Kings,,1.95
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,lowvig,2026-12-19T01:09:11Z,h2h,Columbus Blue Jackets,,1.93
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,lowvig,2026-12-19T01:09:11Z,h2h,Los Angeles Kings,,1.93
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betonlineag,2026-12-19T01:09:02Z,h2h,Columbus Blue Jackets,,1.93
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betonlineag,2026-12-19T01:09:02Z,h2h,Los Angeles Kings,,1.93
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betmgm,2026-12-19T01:08:26Z,h2h,Columbus Blue Jackets,,1.87
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betmgm,2026-12-19T01:08:26Z,h2h,Los Angeles Kings,,1.95
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betus,2026-12-19T01:08:46Z,h2h,Columbus Blue Jackets,,1.91
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betus,2026-12-19T01:08:46Z,h2h,Los Angeles Kings,,1.91
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betrivers,2026-12-19T01:08:44Z,h2h,Columbus Blue Jackets,,1.85
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,betrivers,2026-12-19T01:08:44Z,h2h,Los Angeles Kings,,2.0
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,fanduel,2026-12-19T01:09:20Z,h2h,Columbus Blue Jackets,,1.87
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,fanduel,2026-12-19T01:09:20Z,h2h,Los Angeles Kings,,1.96
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,pinnacle,2026-12-19T01:09:09Z,h2h,Columbus Blue Jackets,,1.93
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,pinnacle,2026-12-19T01:09:09Z,h2h,Los Angeles Kings,,1.97
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,bovada,2026-12-19T01:08:14Z,h2h,Columbus Blue Jackets,,1.89
+2026-12-19T01:09:20+00:00,8b5e0f0f038018d3a7fa55c2e4ec1227,2026-12-20T00:10:00Z,Columbus Blue Jackets,Los Angeles Kings,bovada,2026-12-19T01:08:14Z,h2h,Los Angeles Kings,,1.93
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,draftkings,2026-12-19T01:09:11Z,h2h,Dallas Stars,,1.7
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,draftkings,2026-12-19T01:09:11Z,h2h,Winnipeg Jets,,2.2
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,lowvig,2026-12-19T01:09:11Z,h2h,Dallas Stars,,1.74
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,lowvig,2026-12-19T01:09:11Z,h2h,Winnipeg Jets,,2.19
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betonlineag,2026-12-19T01:09:02Z,h2h,Dallas Stars,,1.74
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betonlineag,2026-12-19T01:09:02Z,h2h,Winnipeg Jets,,2.19
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betmgm,2026-12-19T01:08:26Z,h2h,Dallas Stars,,1.69
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betmgm,2026-12-19T01:08:26Z,h2h,Winnipeg Jets,,2.18
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betus,2026-12-19T01:08:46Z,h2h,Dallas Stars,,1.74
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betus,2026-12-19T01:08:46Z,h2h,Winnipeg Jets,,2.15
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betrivers,2026-12-19T01:08:44Z,h2h,Dallas Stars,,1.74
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,betrivers,2026-12-19T01:08:44Z,h2h,Winnipeg Jets,,2.14
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,fanduel,2026-12-19T01:09:20Z,h2h,Dallas Stars,,1.7
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,fanduel,2026-12-19T01:09:20Z,h2h,Winnipeg Jets,,2.18
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,pinnacle,2026-12-19T01:09:09Z,h2h,Dallas Stars,,1.72
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,pinnacle,2026-12-19T01:09:09Z,h2h,Winnipeg Jets,,2.25
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,bovada,2026-12-19T01:08:14Z,h2h,Dallas Stars,,1.7
+2026-12-19T01:09:20+00:00,2718c7abe48af87a32158f117d72fc5f,2026-12-20T00:10:00Z,Winnipeg Jets,Dallas Stars,bovada,2026-12-19T01:08:14Z,h2h,Winnipeg Jets,,2.22
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,draftkings,2026-12-19T01:09:11Z,h2h,St Louis Blues,,2.4
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,draftkings,2026-12-19T01:09:11Z,h2h,Washington Capitals,,1.6
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,lowvig,2026-12-19T01:09:11Z,h2h,St Louis Blues,,2.48
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,lowvig,2026-12-19T01:09:11Z,h2h,Washington Capitals,,1.6
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betonlineag,2026-12-19T01:09:02Z,h2h,St Louis Blues,,2.48
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betonlineag,2026-12-19T01:09:02Z,h2h,Washington Capitals,,1.6
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betmgm,2026-12-19T01:08:26Z,h2h,St Louis Blues,,2.4
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betmgm,2026-12-19T01:08:26Z,h2h,Washington Capitals,,1.59
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betus,2026-12-19T01:08:46Z,h2h,St Louis Blues,,2.46
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betus,2026-12-19T01:08:46Z,h2h,Washington Capitals,,1.59
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betrivers,2026-12-19T01:08:44Z,h2h,St Louis Blues,,2.4
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,betrivers,2026-12-19T01:08:44Z,h2h,Washington Capitals,,1.6
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,fanduel,2026-12-19T01:09:20Z,h2h,St Louis Blues,,2.4
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,fanduel,2026-12-19T01:09:20Z,h2h,Washington Capitals,,1.59
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,pinnacle,2026-12-19T01:09:09Z,h2h,St Louis Blues,,2.5
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,pinnacle,2026-12-19T01:09:09Z,h2h,Washington Capitals,,1.6
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,bovada,2026-12-19T01:08:14Z,h2h,St Louis Blues,,2.47
+2026-12-19T01:09:20+00:00,8cd25497e7db938f5eb7557c5a4bcb10,2026-12-20T00:10:00Z,Washington Capitals,St Louis Blues,bovada,2026-12-19T01:08:14Z,h2h,Washington Capitals,,1.58
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,draftkings,2026-12-19T01:09:11Z,h2h,Tampa Bay Lightning,,1.74
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,draftkings,2026-12-19T01:09:11Z,h2h,Toronto Maple Leafs,,2.14
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,lowvig,2026-12-19T01:09:11Z,h2h,Tampa Bay Lightning,,1.75
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,lowvig,2026-12-19T01:09:11Z,h2h,Toronto Maple Leafs,,2.18
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betonlineag,2026-12-19T01:09:02Z,h2h,Tampa Bay Lightning,,1.75
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betonlineag,2026-12-19T01:09:02Z,h2h,Toronto Maple Leafs,,2.18
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betmgm,2026-12-19T01:08:26Z,h2h,Tampa Bay Lightning,,1.71
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betmgm,2026-12-19T01:08:26Z,h2h,Toronto Maple Leafs,,2.15
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betus,2026-12-19T01:08:46Z,h2h,Tampa Bay Lightning,,1.74
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betus,2026-12-19T01:08:46Z,h2h,Toronto Maple Leafs,,2.15
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betrivers,2026-12-19T01:08:44Z,h2h,Tampa Bay Lightning,,1.77
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,betrivers,2026-12-19T01:08:44Z,h2h,Toronto Maple Leafs,,2.1
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,fanduel,2026-12-19T01:09:20Z,h2h,Tampa Bay Lightning,,1.7
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,fanduel,2026-12-19T01:09:20Z,h2h,Toronto Maple Leafs,,2.18
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,pinnacle,2026-12-19T01:09:09Z,h2h,Tampa Bay Lightning,,1.75
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,pinnacle,2026-12-19T01:09:09Z,h2h,Toronto Maple Leafs,,2.21
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,bovada,2026-12-19T01:08:14Z,h2h,Tampa Bay Lightning,,1.73
+2026-12-19T01:09:20+00:00,ba7995c240b676a7ac8ac4db60d3b397,2026-12-20T00:10:00Z,Toronto Maple Leafs,Tampa Bay Lightning,bovada,2026-12-19T01:08:14Z,h2h,Toronto Maple Leafs,,2.17
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,draftkings,2026-12-19T01:09:11Z,h2h,San Jose Sharks,,1.62
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,draftkings,2026-12-19T01:09:11Z,h2h,Vancouver Canucks,,2.36
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,lowvig,2026-12-19T01:09:11Z,h2h,San Jose Sharks,,1.62
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,lowvig,2026-12-19T01:09:11Z,h2h,Vancouver Canucks,,2.41
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betonlineag,2026-12-19T01:09:02Z,h2h,San Jose Sharks,,1.62
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betonlineag,2026-12-19T01:09:02Z,h2h,Vancouver Canucks,,2.41
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betus,2026-12-19T01:08:46Z,h2h,San Jose Sharks,,1.62
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betus,2026-12-19T01:08:46Z,h2h,Vancouver Canucks,,2.38
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betmgm,2026-12-19T01:08:26Z,h2h,San Jose Sharks,,1.61
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betmgm,2026-12-19T01:08:26Z,h2h,Vancouver Canucks,,2.35
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betrivers,2026-12-19T01:08:44Z,h2h,San Jose Sharks,,1.65
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,betrivers,2026-12-19T01:08:44Z,h2h,Vancouver Canucks,,2.3
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,fanduel,2026-12-19T01:09:20Z,h2h,San Jose Sharks,,1.59
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,fanduel,2026-12-19T01:09:20Z,h2h,Vancouver Canucks,,2.4
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,pinnacle,2026-12-19T01:09:09Z,h2h,San Jose Sharks,,1.64
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,pinnacle,2026-12-19T01:09:09Z,h2h,Vancouver Canucks,,2.41
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,bovada,2026-12-19T01:08:14Z,h2h,San Jose Sharks,,1.61
+2026-12-19T01:09:20+00:00,f804559f7a84c9dfcf69df29367704eb,2026-12-20T03:10:00Z,Vancouver Canucks,San Jose Sharks,bovada,2026-12-19T01:08:14Z,h2h,Vancouver Canucks,,2.37
