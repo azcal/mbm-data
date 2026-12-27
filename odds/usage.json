@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "remaining": 82,
+ "remaining": 79,
  "used": 418,
  "calls": [
   {
@@ -650,6 +650,24 @@
    "sport": "americanfootball_nfl",
    "status": 200,
    "cost": "3"
+  },
+  {
+   "ts": "2026-12-27T20:54:06+00:00",
+   "sport": "alt_americanfootball_nfl",
+   "status": 200,
+   "cost": "1"
+  },
+  {
+   "ts": "2026-12-27T20:54:06+00:00",
+   "sport": "alt_americanfootball_nfl",
+   "status": 200,
+   "cost": "1"
+  },
+  {
+   "ts": "2026-12-27T20:54:06+00:00",
+   "sport": "alt_americanfootball_nfl",
+   "status": 200,
+   "cost": "1"
   }
  ]
 }
