@@ -1,7 +1,7 @@
 {
  "month": "2026-12",
- "remaining": 45,
- "used": 455,
+ "remaining": 40,
+ "used": 460,
  "calls": [
   {
    "ts": "2026-12-01T06:42:46+00:00",
@@ -725,6 +725,18 @@
   },
   {
    "ts": "2026-12-30T02:34:41+00:00",
+   "sport": "icehockey_nhl",
+   "status": 200,
+   "cost": "1"
+  },
+  {
+   "ts": "2026-12-31T02:24:27+00:00",
+   "sport": "basketball_nba",
+   "status": 200,
+   "cost": "2"
+  },
+  {
+   "ts": "2026-12-31T02:24:27+00:00",
    "sport": "icehockey_nhl",
    "status": 200,
    "cost": "1"
