@@ -1,0 +1,6 @@
+snap_date,event_id,start,name,state,completed,home,home_id,home_score,away,away_id,away_score,neutral
+2027-01-01,401893042,2027-01-01T19:00Z,FLA @ NSH,in,False,NSH,27,3,FLA,26,3,False
+2027-01-01,401893043,2027-01-01T20:00Z,BOS @ CHI,in,False,CHI,4,3,BOS,1,1,False
+2027-01-01,401893044,2027-01-01T21:00Z,NJ @ ANA,in,False,ANA,25,0,NJ,11,0,False
+2027-01-01,401893045,2027-01-01T21:00Z,PHI @ SJ,in,False,SJ,18,0,PHI,15,1,False
+2027-01-01,401893046,2027-01-01T23:00Z,MIN @ PIT,pre,False,PIT,16,0,MIN,30,0,False
