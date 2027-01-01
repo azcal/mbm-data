@@ -1,0 +1,153 @@
+snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,fanduel,2027-01-01T02:35:42Z,h2h,Los Angeles Lakers,,1.01
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,fanduel,2027-01-01T02:35:42Z,h2h,New Orleans Pelicans,,18.0
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,fanduel,2027-01-01T02:35:42Z,spreads,Los Angeles Lakers,-16.5,1.82
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,fanduel,2027-01-01T02:35:42Z,spreads,New Orleans Pelicans,16.5,1.93
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,draftkings,2027-01-01T02:35:30Z,h2h,Los Angeles Lakers,,1.02
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,draftkings,2027-01-01T02:35:30Z,h2h,New Orleans Pelicans,,22.0
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,draftkings,2027-01-01T02:35:30Z,spreads,Los Angeles Lakers,-16.5,1.89
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,draftkings,2027-01-01T02:35:30Z,spreads,New Orleans Pelicans,16.5,1.86
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betmgm,2027-01-01T02:35:37Z,h2h,Los Angeles Lakers,,1.01
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betmgm,2027-01-01T02:35:37Z,h2h,New Orleans Pelicans,,21.0
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betmgm,2027-01-01T02:35:37Z,spreads,Los Angeles Lakers,-16.5,1.8
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betmgm,2027-01-01T02:35:37Z,spreads,New Orleans Pelicans,16.5,1.95
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betrivers,2027-01-01T02:35:39Z,spreads,Los Angeles Lakers,-16.5,1.91
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,betrivers,2027-01-01T02:35:39Z,spreads,New Orleans Pelicans,16.5,1.82
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,pinnacle,2027-01-01T02:35:45Z,h2h,Los Angeles Lakers,,1.04
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,pinnacle,2027-01-01T02:35:45Z,h2h,New Orleans Pelicans,,16.86
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,pinnacle,2027-01-01T02:35:45Z,spreads,Los Angeles Lakers,-15.0,1.9
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,pinnacle,2027-01-01T02:35:45Z,spreads,New Orleans Pelicans,15.0,1.95
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,bovada,2027-01-01T02:35:07Z,spreads,Los Angeles Lakers,-17.5,1.87
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,bovada,2027-01-01T02:35:07Z,spreads,New Orleans Pelicans,17.5,1.87
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,mybookieag,2027-01-01T02:35:37Z,h2h,Los Angeles Lakers,,1.02
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,mybookieag,2027-01-01T02:35:37Z,h2h,New Orleans Pelicans,,12.5
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,mybookieag,2027-01-01T02:35:37Z,spreads,Los Angeles Lakers,-15.5,1.9
+2027-01-01T02:35:53+00:00,676fea61db81a60da331758e3f6c434b,2027-01-01T01:11:00Z,New Orleans Pelicans,Los Angeles Lakers,mybookieag,2027-01-01T02:35:37Z,spreads,New Orleans Pelicans,15.5,1.85
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,fanduel,2027-01-01T02:35:42Z,h2h,Miami Heat,,2.48
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,fanduel,2027-01-01T02:35:42Z,h2h,Oklahoma City Thunder,,1.52
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,fanduel,2027-01-01T02:35:42Z,spreads,Miami Heat,4.5,1.89
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,fanduel,2027-01-01T02:35:42Z,spreads,Oklahoma City Thunder,-4.5,1.85
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,draftkings,2027-01-01T02:35:30Z,h2h,Miami Heat,,2.58
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,draftkings,2027-01-01T02:35:30Z,h2h,Oklahoma City Thunder,,1.48
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,draftkings,2027-01-01T02:35:30Z,spreads,Miami Heat,3.5,1.95
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,draftkings,2027-01-01T02:35:30Z,spreads,Oklahoma City Thunder,-3.5,1.81
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betrivers,2027-01-01T02:35:39Z,h2h,Miami Heat,,2.65
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betrivers,2027-01-01T02:35:39Z,h2h,Oklahoma City Thunder,,1.47
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betrivers,2027-01-01T02:35:39Z,spreads,Miami Heat,4.5,1.83
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betrivers,2027-01-01T02:35:39Z,spreads,Oklahoma City Thunder,-4.5,1.89
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betmgm,2027-01-01T02:35:37Z,h2h,Miami Heat,,2.5
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betmgm,2027-01-01T02:35:37Z,h2h,Oklahoma City Thunder,,1.5
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betmgm,2027-01-01T02:35:37Z,spreads,Miami Heat,3.5,1.93
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,betmgm,2027-01-01T02:35:37Z,spreads,Oklahoma City Thunder,-3.5,1.83
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,pinnacle,2027-01-01T02:35:45Z,h2h,Miami Heat,,3.28
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,pinnacle,2027-01-01T02:35:45Z,h2h,Oklahoma City Thunder,,1.33
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,pinnacle,2027-01-01T02:35:45Z,spreads,Miami Heat,6.5,1.89
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,pinnacle,2027-01-01T02:35:45Z,spreads,Oklahoma City Thunder,-6.5,1.89
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,mybookieag,2027-01-01T02:35:37Z,h2h,Miami Heat,,2.4
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,mybookieag,2027-01-01T02:35:37Z,h2h,Oklahoma City Thunder,,1.55
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,mybookieag,2027-01-01T02:35:37Z,spreads,Miami Heat,3.5,1.9
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,mybookieag,2027-01-01T02:35:37Z,spreads,Oklahoma City Thunder,-3.5,1.85
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,bovada,2027-01-01T02:30:40Z,h2h,Miami Heat,,3.0
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,bovada,2027-01-01T02:30:40Z,h2h,Oklahoma City Thunder,,1.36
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,bovada,2027-01-01T02:30:40Z,spreads,Miami Heat,6.0,1.83
+2027-01-01T02:35:53+00:00,8d621fd7ab8d2863f8d1423ea8953741,2027-01-01T01:12:00Z,Oklahoma City Thunder,Miami Heat,bovada,2027-01-01T02:30:40Z,spreads,Oklahoma City Thunder,-6.0,1.91
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,2027-01-01T02:35:42Z,h2h,New York Knicks,,2.24
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,2027-01-01T02:35:42Z,h2h,Phoenix Suns,,1.63
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,2027-01-01T02:35:42Z,spreads,New York Knicks,3.5,1.88
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,fanduel,2027-01-01T02:35:42Z,spreads,Phoenix Suns,-3.5,1.88
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,2027-01-01T02:35:30Z,h2h,New York Knicks,,2.37
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,2027-01-01T02:35:30Z,h2h,Phoenix Suns,,1.56
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,2027-01-01T02:35:30Z,spreads,New York Knicks,3.5,1.91
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,draftkings,2027-01-01T02:35:30Z,spreads,Phoenix Suns,-3.5,1.85
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,bovada,2027-01-01T02:35:07Z,h2h,New York Knicks,,2.15
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,bovada,2027-01-01T02:35:07Z,h2h,Phoenix Suns,,1.67
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,bovada,2027-01-01T02:35:07Z,spreads,New York Knicks,3.0,1.87
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,bovada,2027-01-01T02:35:07Z,spreads,Phoenix Suns,-3.0,1.87
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,mybookieag,2027-01-01T02:35:37Z,h2h,New York Knicks,,2.0
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,mybookieag,2027-01-01T02:35:37Z,h2h,Phoenix Suns,,1.8
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,mybookieag,2027-01-01T02:35:37Z,spreads,New York Knicks,1.5,1.9
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,mybookieag,2027-01-01T02:35:37Z,spreads,Phoenix Suns,-1.5,1.9
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betrivers,2027-01-01T02:35:39Z,h2h,New York Knicks,,2.1
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betrivers,2027-01-01T02:35:39Z,h2h,Phoenix Suns,,1.72
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betrivers,2027-01-01T02:35:39Z,spreads,New York Knicks,2.5,1.81
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betrivers,2027-01-01T02:35:39Z,spreads,Phoenix Suns,-2.5,1.92
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,2027-01-01T02:35:37Z,h2h,New York Knicks,,2.35
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,2027-01-01T02:35:37Z,h2h,Phoenix Suns,,1.57
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,2027-01-01T02:35:37Z,spreads,New York Knicks,3.5,1.87
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,betmgm,2027-01-01T02:35:37Z,spreads,Phoenix Suns,-3.5,1.87
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,2027-01-01T02:35:45Z,h2h,New York Knicks,,1.75
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,2027-01-01T02:35:45Z,h2h,Phoenix Suns,,2.06
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,2027-01-01T02:35:45Z,spreads,New York Knicks,-2.0,1.88
+2027-01-01T02:35:53+00:00,3d321437ea99e86cb237f71333fad8fc,2027-01-01T02:11:00Z,Phoenix Suns,New York Knicks,pinnacle,2027-01-01T02:35:45Z,spreads,Phoenix Suns,2.0,1.9
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,2027-01-01T02:35:42Z,h2h,Milwaukee Bucks,,5.4
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,2027-01-01T02:35:42Z,h2h,Philadelphia 76ers,,1.17
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,2027-01-01T02:35:42Z,spreads,Milwaukee Bucks,10.5,1.95
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,fanduel,2027-01-01T02:35:42Z,spreads,Philadelphia 76ers,-10.5,1.87
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,mybookieag,2027-01-01T02:35:37Z,h2h,Milwaukee Bucks,,5.3
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,mybookieag,2027-01-01T02:35:37Z,h2h,Philadelphia 76ers,,1.16
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,mybookieag,2027-01-01T02:35:37Z,spreads,Milwaukee Bucks,11.0,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,mybookieag,2027-01-01T02:35:37Z,spreads,Philadelphia 76ers,-11.0,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,2027-01-01T02:35:30Z,h2h,Milwaukee Bucks,,5.47
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,2027-01-01T02:35:30Z,h2h,Philadelphia 76ers,,1.16
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,2027-01-01T02:35:30Z,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,draftkings,2027-01-01T02:35:30Z,spreads,Philadelphia 76ers,-11.5,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,2027-01-01T02:35:23Z,spreads,Milwaukee Bucks,11.5,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betonlineag,2027-01-01T02:35:23Z,spreads,Philadelphia 76ers,-11.5,1.91
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,lowvig,2027-01-01T02:35:11Z,spreads,Milwaukee Bucks,11.5,1.94
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,lowvig,2027-01-01T02:35:11Z,spreads,Philadelphia 76ers,-11.5,1.94
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,2027-01-01T02:35:37Z,h2h,Milwaukee Bucks,,5.5
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,2027-01-01T02:35:37Z,h2h,Philadelphia 76ers,,1.17
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,2027-01-01T02:35:37Z,spreads,Milwaukee Bucks,11.5,1.89
+2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,Milwaukee Bucks,Philadelphia 76ers,betmgm,2027-01-01T02:35:37Z,spreads,Philadelphia 76ers,-11.5,1.95
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,2027-01-01T02:35:42Z,h2h,Dallas Mavericks,,8.3
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,2027-01-01T02:35:42Z,h2h,Houston Rockets,,1.09
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,2027-01-01T02:35:42Z,spreads,Dallas Mavericks,15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,fanduel,2027-01-01T02:35:42Z,spreads,Houston Rockets,-15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,2027-01-01T02:35:30Z,h2h,Dallas Mavericks,,8.2
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,2027-01-01T02:35:30Z,h2h,Houston Rockets,,1.09
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,2027-01-01T02:35:30Z,spreads,Dallas Mavericks,16.5,1.88
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,draftkings,2027-01-01T02:35:30Z,spreads,Houston Rockets,-16.5,1.94
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,2027-01-01T02:35:39Z,h2h,Dallas Mavericks,,8.0
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,2027-01-01T02:35:39Z,h2h,Houston Rockets,,1.08
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,2027-01-01T02:35:39Z,spreads,Dallas Mavericks,15.5,1.89
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betrivers,2027-01-01T02:35:39Z,spreads,Houston Rockets,-15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,2027-01-01T02:35:37Z,h2h,Dallas Mavericks,,9.25
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,2027-01-01T02:35:37Z,h2h,Houston Rockets,,1.08
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,2027-01-01T02:35:37Z,spreads,Dallas Mavericks,15.5,1.93
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betmgm,2027-01-01T02:35:37Z,spreads,Houston Rockets,-15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,lowvig,2027-01-01T02:35:11Z,spreads,Dallas Mavericks,15.5,1.94
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,lowvig,2027-01-01T02:35:11Z,spreads,Houston Rockets,-15.5,1.94
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,2027-01-01T02:35:23Z,spreads,Dallas Mavericks,15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,betonlineag,2027-01-01T02:35:23Z,spreads,Houston Rockets,-15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,mybookieag,2027-01-01T02:35:37Z,h2h,Dallas Mavericks,,7.7
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,mybookieag,2027-01-01T02:35:37Z,h2h,Houston Rockets,,1.08
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,mybookieag,2027-01-01T02:35:37Z,spreads,Dallas Mavericks,15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,mybookieag,2027-01-01T02:35:37Z,spreads,Houston Rockets,-15.5,1.91
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,2027-01-01T02:35:45Z,h2h,Dallas Mavericks,,7.16
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,2027-01-01T02:35:45Z,h2h,Houston Rockets,,1.11
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,2027-01-01T02:35:45Z,spreads,Dallas Mavericks,15.0,1.96
+2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,2027-01-01T02:35:45Z,spreads,Houston Rockets,-15.0,1.93
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,2027-01-01T02:35:42Z,h2h,Boston Celtics,,1.37
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,2027-01-01T02:35:42Z,h2h,Utah Jazz,,3.2
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,2027-01-01T02:35:42Z,spreads,Boston Celtics,-6.5,1.87
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,2027-01-01T02:35:42Z,spreads,Utah Jazz,6.5,1.95
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,2027-01-01T02:35:39Z,h2h,Boston Celtics,,1.32
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,2027-01-01T02:35:39Z,h2h,Utah Jazz,,3.4
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,2027-01-01T02:35:39Z,spreads,Boston Celtics,-6.5,1.79
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,2027-01-01T02:35:39Z,spreads,Utah Jazz,6.5,2.02
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,2027-01-01T02:35:30Z,h2h,Boston Celtics,,1.34
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,2027-01-01T02:35:30Z,h2h,Utah Jazz,,3.4
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,2027-01-01T02:35:30Z,spreads,Boston Celtics,-7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,2027-01-01T02:35:30Z,spreads,Utah Jazz,7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,2027-01-01T02:35:37Z,h2h,Boston Celtics,,1.34
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,2027-01-01T02:35:37Z,h2h,Utah Jazz,,3.4
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,2027-01-01T02:35:37Z,spreads,Boston Celtics,-7.5,1.93
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,2027-01-01T02:35:37Z,spreads,Utah Jazz,7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,lowvig,2027-01-01T02:35:11Z,spreads,Boston Celtics,-7.5,1.94
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,lowvig,2027-01-01T02:35:11Z,spreads,Utah Jazz,7.5,1.94
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betonlineag,2027-01-01T02:35:23Z,spreads,Boston Celtics,-7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betonlineag,2027-01-01T02:35:23Z,spreads,Utah Jazz,7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,2027-01-01T02:35:45Z,h2h,Boston Celtics,,1.32
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,2027-01-01T02:35:45Z,h2h,Utah Jazz,,3.62
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,2027-01-01T02:35:45Z,spreads,Boston Celtics,-7.5,1.91
+2027-01-01T02:35:53+00:00,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,2027-01-01T02:35:45Z,spreads,Utah Jazz,7.5,1.98

@@ -1,0 +1,115 @@
+snap_ts,event_id,commence,home,away,book,book_update,market,outcome,point,price
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,draftkings,2027-01-01T02:35:11Z,h2h,Calgary Flames,,1.04
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,draftkings,2027-01-01T02:35:11Z,h2h,Winnipeg Jets,,12.0
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,betmgm,2027-01-01T02:35:25Z,h2h,Calgary Flames,,1.02
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,betmgm,2027-01-01T02:35:25Z,h2h,Winnipeg Jets,,13.5
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,fanduel,2027-01-01T02:35:11Z,h2h,Calgary Flames,,1.02
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,fanduel,2027-01-01T02:35:11Z,h2h,Winnipeg Jets,,13.0
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,pinnacle,2027-01-01T02:35:46Z,h2h,Calgary Flames,,1.05
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,pinnacle,2027-01-01T02:35:46Z,h2h,Winnipeg Jets,,12.37
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,bovada,2027-01-01T02:35:28Z,h2h,Calgary Flames,,1.03
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,bovada,2027-01-01T02:35:28Z,h2h,Winnipeg Jets,,13.0
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,mybookieag,2027-01-01T02:35:11Z,h2h,Calgary Flames,,1.04
+2027-01-01T02:35:53+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:09:20Z,Calgary Flames,Winnipeg Jets,mybookieag,2027-01-01T02:35:11Z,h2h,Winnipeg Jets,,10.25
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,draftkings,2027-01-01T02:35:11Z,h2h,Dallas Stars,,2.24
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,draftkings,2027-01-01T02:35:11Z,h2h,New York Rangers,,1.62
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,betmgm,2027-01-01T02:35:25Z,h2h,Dallas Stars,,2.15
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,betmgm,2027-01-01T02:35:25Z,h2h,New York Rangers,,1.69
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,fanduel,2027-01-01T02:35:11Z,h2h,Dallas Stars,,2.26
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,fanduel,2027-01-01T02:35:11Z,h2h,New York Rangers,,1.62
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,pinnacle,2027-01-01T02:35:46Z,h2h,Dallas Stars,,2.44
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,pinnacle,2027-01-01T02:35:46Z,h2h,New York Rangers,,1.59
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,bovada,2027-01-01T02:35:28Z,h2h,Dallas Stars,,2.15
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,bovada,2027-01-01T02:35:28Z,h2h,New York Rangers,,1.67
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,mybookieag,2027-01-01T02:35:11Z,h2h,Dallas Stars,,2.35
+2027-01-01T02:35:53+00:00,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:08:44Z,Dallas Stars,New York Rangers,mybookieag,2027-01-01T02:35:11Z,h2h,New York Rangers,,1.55
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,draftkings,2027-01-01T02:35:11Z,h2h,Florida Panthers,,1.8
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,draftkings,2027-01-01T02:35:11Z,h2h,Nashville Predators,,2.05
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betonlineag,2027-01-01T02:35:41Z,h2h,Florida Panthers,,1.82
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betonlineag,2027-01-01T02:35:41Z,h2h,Nashville Predators,,2.08
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,lowvig,2027-01-01T02:35:25Z,h2h,Florida Panthers,,1.82
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,lowvig,2027-01-01T02:35:25Z,h2h,Nashville Predators,,2.08
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,mybookieag,2027-01-01T02:35:11Z,h2h,Florida Panthers,,1.8
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,mybookieag,2027-01-01T02:35:11Z,h2h,Nashville Predators,,2.02
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betus,2027-01-01T02:35:19Z,h2h,Florida Panthers,,1.83
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betus,2027-01-01T02:35:19Z,h2h,Nashville Predators,,2.0
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betrivers,2027-01-01T02:35:39Z,h2h,Florida Panthers,,1.75
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betrivers,2027-01-01T02:35:39Z,h2h,Nashville Predators,,2.12
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,fanduel,2027-01-01T02:35:11Z,h2h,Florida Panthers,,1.83
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,fanduel,2027-01-01T02:35:11Z,h2h,Nashville Predators,,2.0
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betmgm,2027-01-01T02:35:25Z,h2h,Florida Panthers,,1.77
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,betmgm,2027-01-01T02:35:25Z,h2h,Nashville Predators,,2.05
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,pinnacle,2027-01-01T02:35:46Z,h2h,Florida Panthers,,1.81
+2027-01-01T02:35:53+00:00,f40f7bd395573df6789eb2a286f9ea4f,2027-01-01T19:10:00Z,Nashville Predators,Florida Panthers,pinnacle,2027-01-01T02:35:46Z,h2h,Nashville Predators,,2.11
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,draftkings,2027-01-01T02:35:11Z,h2h,Boston Bruins,,1.65
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,draftkings,2027-01-01T02:35:11Z,h2h,Chicago Blackhawks,,2.3
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betonlineag,2027-01-01T02:35:41Z,h2h,Boston Bruins,,1.67
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betonlineag,2027-01-01T02:35:41Z,h2h,Chicago Blackhawks,,2.32
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,lowvig,2027-01-01T02:35:25Z,h2h,Boston Bruins,,1.67
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,lowvig,2027-01-01T02:35:25Z,h2h,Chicago Blackhawks,,2.32
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,mybookieag,2027-01-01T02:35:11Z,h2h,Boston Bruins,,1.66
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,mybookieag,2027-01-01T02:35:11Z,h2h,Chicago Blackhawks,,2.24
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betus,2027-01-01T02:35:19Z,h2h,Boston Bruins,,1.67
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betus,2027-01-01T02:35:19Z,h2h,Chicago Blackhawks,,2.29
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betrivers,2027-01-01T02:35:39Z,h2h,Boston Bruins,,1.65
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betrivers,2027-01-01T02:35:39Z,h2h,Chicago Blackhawks,,2.3
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,fanduel,2027-01-01T02:35:11Z,h2h,Boston Bruins,,1.64
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,fanduel,2027-01-01T02:35:11Z,h2h,Chicago Blackhawks,,2.3
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betmgm,2027-01-01T02:35:25Z,h2h,Boston Bruins,,1.65
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,betmgm,2027-01-01T02:35:25Z,h2h,Chicago Blackhawks,,2.25
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,pinnacle,2027-01-01T02:35:46Z,h2h,Boston Bruins,,1.68
+2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,Chicago Blackhawks,Boston Bruins,pinnacle,2027-01-01T02:35:46Z,h2h,Chicago Blackhawks,,2.32
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,2027-01-01T02:35:11Z,h2h,Anaheim Ducks,,2.24
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,2027-01-01T02:35:11Z,h2h,New Jersey Devils,,1.68
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betonlineag,2027-01-01T02:35:41Z,h2h,Anaheim Ducks,,2.28
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betonlineag,2027-01-01T02:35:41Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,lowvig,2027-01-01T02:35:25Z,h2h,Anaheim Ducks,,2.28
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,lowvig,2027-01-01T02:35:25Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,mybookieag,2027-01-01T02:35:11Z,h2h,Anaheim Ducks,,2.18
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,mybookieag,2027-01-01T02:35:11Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betus,2027-01-01T02:35:19Z,h2h,Anaheim Ducks,,2.25
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betus,2027-01-01T02:35:19Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betrivers,2027-01-01T02:35:39Z,h2h,Anaheim Ducks,,2.23
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betrivers,2027-01-01T02:35:39Z,h2h,New Jersey Devils,,1.7
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,2027-01-01T02:35:11Z,h2h,Anaheim Ducks,,2.2
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,2027-01-01T02:35:11Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,2027-01-01T02:35:25Z,h2h,Anaheim Ducks,,2.2
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,2027-01-01T02:35:25Z,h2h,New Jersey Devils,,1.69
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,2027-01-01T02:35:46Z,h2h,Anaheim Ducks,,2.28
+2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,2027-01-01T02:35:46Z,h2h,New Jersey Devils,,1.71
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,2027-01-01T02:35:11Z,h2h,Philadelphia Flyers,,1.89
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,2027-01-01T02:35:11Z,h2h,San Jose Sharks,,1.93
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,lowvig,2027-01-01T02:35:25Z,h2h,Philadelphia Flyers,,1.89
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,lowvig,2027-01-01T02:35:25Z,h2h,San Jose Sharks,,1.98
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betonlineag,2027-01-01T02:35:41Z,h2h,Philadelphia Flyers,,1.89
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betonlineag,2027-01-01T02:35:41Z,h2h,San Jose Sharks,,1.98
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betus,2027-01-01T02:35:19Z,h2h,Philadelphia Flyers,,1.91
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betus,2027-01-01T02:35:19Z,h2h,San Jose Sharks,,1.91
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,mybookieag,2027-01-01T02:35:11Z,h2h,Philadelphia Flyers,,1.93
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,mybookieag,2027-01-01T02:35:11Z,h2h,San Jose Sharks,,1.88
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betrivers,2027-01-01T02:35:39Z,h2h,Philadelphia Flyers,,2.0
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betrivers,2027-01-01T02:35:39Z,h2h,San Jose Sharks,,1.85
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,2027-01-01T02:35:11Z,h2h,Philadelphia Flyers,,1.9
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,2027-01-01T02:35:11Z,h2h,San Jose Sharks,,1.93
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,2027-01-01T02:35:25Z,h2h,Philadelphia Flyers,,1.91
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,2027-01-01T02:35:25Z,h2h,San Jose Sharks,,1.91
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,2027-01-01T02:35:46Z,h2h,Philadelphia Flyers,,1.95
+2027-01-01T02:35:53+00:00,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,2027-01-01T02:35:46Z,h2h,San Jose Sharks,,1.95
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,2027-01-01T02:35:11Z,h2h,Minnesota Wild,,1.52
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,2027-01-01T02:35:11Z,h2h,Pittsburgh Penguins,,2.6
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betonlineag,2027-01-01T02:35:41Z,h2h,Minnesota Wild,,1.51
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betonlineag,2027-01-01T02:35:41Z,h2h,Pittsburgh Penguins,,2.71
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,lowvig,2027-01-01T02:35:25Z,h2h,Minnesota Wild,,1.51
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,lowvig,2027-01-01T02:35:25Z,h2h,Pittsburgh Penguins,,2.71
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,mybookieag,2027-01-01T02:35:11Z,h2h,Minnesota Wild,,1.52
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,mybookieag,2027-01-01T02:35:11Z,h2h,Pittsburgh Penguins,,2.54
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betus,2027-01-01T02:35:19Z,h2h,Minnesota Wild,,1.51
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betus,2027-01-01T02:35:19Z,h2h,Pittsburgh Penguins,,2.67
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,2027-01-01T02:35:39Z,h2h,Minnesota Wild,,1.54
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,2027-01-01T02:35:39Z,h2h,Pittsburgh Penguins,,2.55
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,2027-01-01T02:35:11Z,h2h,Minnesota Wild,,1.49
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,2027-01-01T02:35:11Z,h2h,Pittsburgh Penguins,,2.68
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,2027-01-01T02:35:25Z,h2h,Minnesota Wild,,1.5
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,2027-01-01T02:35:25Z,h2h,Pittsburgh Penguins,,2.65
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,2027-01-01T02:35:46Z,h2h,Minnesota Wild,,1.52
+2027-01-01T02:35:53+00:00,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,2027-01-01T02:35:46Z,h2h,Pittsburgh Penguins,,2.72
