@@ -630,7 +630,19 @@ nba,2026-12-31T02:24:27+00:00,d1a909f847c9085dbe2bc5f154f47fe5,2026-12-31T20:10:
 nhl,2026-12-31T02:24:27+00:00,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,2026-12-31,Ottawa Senators,Pittsburgh Penguins,away,Pittsburgh Penguins,pinnacle,2.83,0.3534,0.3907,0.3556,0.1057,10,loss,-1.0,2027-01-01
 nhl,2026-12-31T02:24:27+00:00,7f574a0b266a333e413928b1db45dea6,2026-12-31T20:10:00Z,2026-12-31,Vegas Golden Knights,St Louis Blues,away,St Louis Blues,betrivers,2.38,0.4202,0.4363,0.4157,0.0385,10,win,1.38,2027-01-01
 nhl,2026-12-31T02:24:27+00:00,beeb3b029b1b138857f81fde05503439,2027-01-01T01:10:00Z,2026-12-31,Calgary Flames,Winnipeg Jets,home,Calgary Flames,betonlineag,2.23,0.4484,0.4895,0.447,0.0916,10,win,1.23,2027-01-01
-nhl,2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,2027-01-01,Anaheim Ducks,New Jersey Devils,home,Anaheim Ducks,betonlineag,2.28,0.4386,0.4624,0.4289,0.0542,9,,,
-nhl,2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,2027-01-01,Chicago Blackhawks,Boston Bruins,home,Chicago Blackhawks,betonlineag,2.32,0.431,0.4456,0.4185,0.0337,9,,,
+nhl,2027-01-01T02:35:53+00:00,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,2027-01-01,Anaheim Ducks,New Jersey Devils,home,Anaheim Ducks,betonlineag,2.28,0.4386,0.4624,0.4289,0.0542,9,loss,-1.0,2027-01-02
+nhl,2027-01-01T02:35:53+00:00,b602c18b40d6e46d9e9b4f1dff9b4d03,2027-01-01T20:10:00Z,2027-01-01,Chicago Blackhawks,Boston Bruins,home,Chicago Blackhawks,betonlineag,2.32,0.431,0.4456,0.4185,0.0337,9,win,1.32,2027-01-02
 nba,2027-01-01T02:35:53+00:00,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,2027-01-01,Houston Rockets,Dallas Mavericks,away,Dallas Mavericks,betmgm,9.25,0.1081,0.4019,0.1181,2.7172,6,,,
 nba,2027-01-01T02:35:53+00:00,8e77ce35933c6111ecd32e5cfd7bf93f,2027-01-02T01:10:00Z,2027-01-01,Milwaukee Bucks,Philadelphia 76ers,home,Milwaukee Bucks,betmgm,5.5,0.1818,0.2744,0.1767,0.5091,4,,,
+nba,2027-01-02T02:34:33+00:00,4689bc57e22f0b88c6634d587940099d,2027-01-03T02:10:00Z,2027-01-02,Phoenix Suns,Sacramento Kings,away,Sacramento Kings,fanduel,6.3,0.1587,0.1974,0.1615,0.2435,6,,,
+nba,2027-01-02T02:34:33+00:00,52c3d3c0342683f1f7798a376a252ea6,2027-01-02T18:10:00Z,2027-01-02,Charlotte Hornets,Cleveland Cavaliers,home,Charlotte Hornets,bovada,2.25,0.4444,0.5929,0.438,0.334,6,,,
+nba,2027-01-02T02:34:33+00:00,96a3741b1258a8a7e316ccab01eeb271,2027-01-03T00:10:00Z,2027-01-02,New Orleans Pelicans,Miami Heat,home,New Orleans Pelicans,fanduel,2.94,0.3401,0.3991,0.331,0.1734,6,,,
+nba,2027-01-02T02:34:33+00:00,9ccc2fa4f4cd5aa99a38b73643b55eea,2027-01-03T01:40:00Z,2027-01-02,Golden State Warriors,Brooklyn Nets,away,Brooklyn Nets,betrivers,3.95,0.2532,0.3644,0.2527,0.4395,6,,,
+nba,2027-01-02T02:34:33+00:00,9d23a2619260a71988e5161681c994de,2027-01-03T01:10:00Z,2027-01-02,Chicago Bulls,Los Angeles Lakers,home,Chicago Bulls,betrivers,3.55,0.2817,0.4104,0.2934,0.4569,6,,,
+nba,2027-01-02T02:34:33+00:00,b5d81f5defb6f0f0b18af7d1fd1e1a69,2027-01-03T00:10:00Z,2027-01-02,Indiana Pacers,Minnesota Timberwolves,home,Indiana Pacers,bovada,2.3,0.4348,0.4538,0.4315,0.0437,6,,,
+nhl,2027-01-02T02:34:33+00:00,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,2027-01-02,San Jose Sharks,Toronto Maple Leafs,home,San Jose Sharks,betonlineag,2.28,0.4386,0.5056,0.4289,0.1528,10,,,
+nhl,2027-01-02T02:34:33+00:00,0c65e3b40bcc1fc758aa053aedf6a938,2027-01-03T03:10:00Z,2027-01-02,Utah Mammoth,Vancouver Canucks,away,Vancouver Canucks,betrivers,3.9,0.2564,0.2832,0.2668,0.1045,9,,,
+nhl,2027-01-02T02:34:33+00:00,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,2027-01-02,Detroit Red Wings,Edmonton Oilers,home,Detroit Red Wings,pinnacle,2.27,0.4405,0.4722,0.4352,0.072,10,,,
+nhl,2027-01-02T02:34:33+00:00,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,2027-01-02,Winnipeg Jets,Calgary Flames,away,Calgary Flames,draftkings,2.45,0.4082,0.4317,0.3992,0.0576,10,,,
+nhl,2027-01-02T02:34:33+00:00,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,2027-01-02,Dallas Stars,Chicago Blackhawks,away,Chicago Blackhawks,betonlineag,3.56,0.2809,0.3007,0.2754,0.0706,10,,,
+nhl,2027-01-02T02:34:33+00:00,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,2027-01-02,Florida Panthers,Montréal Canadiens,away,Montréal Canadiens,pinnacle,2.2,0.4545,0.5225,0.4487,0.1494,10,,,
